@@ -1,0 +1,2833 @@
+@name hyprland-0.57.2p0
+@version 18
+@comment pkgpath=wayland/hyprland ftp=yes
+@arch aarch64,arm64
++DESC
+@sha Q7TpcSJF57XE8ij71UTWI1anXSMVtV5XcREUh56fDuw=
+@size 259
+@depend audio/libcanberra,-main:libcanberra-*:libcanberra-0.30p7
+@depend devel/abseil-cpp:abseil-cpp-*:abseil-cpp-20260817.0
+@depend devel/epoll-shim:epoll-shim-*:epoll-shim-0.0.20240608
+@depend devel/libinotify:libinotify-*:libinotify-20240724
+@depend devel/pango:pango-*:pango-1.58.2
+@depend devel/readline:readline-*:readline-8.3p0
+@depend devel/udis86:udis86-*:udis86-1.7.2p12
+@depend graphics/cairo:cairo-*:cairo-1.18.6
+@depend graphics/glslang:glslang-*:glslang-16.5.0
+@depend graphics/lcms2:lcms2-*:lcms2-2.18pl20260420
+@depend lang/lua/5.5:lua->=5.5,<5.6:lua-5.5.1
+@depend math/muparser:muparser-*:muparser-2.3.5
+@depend sysutils/e2fsprogs:e2fsprogs-*:e2fsprogs-1.47.3
+@depend textproc/re2:re2-*:re2-20251105p1
+@depend wayland/aquamarine:aquamarine-*:aquamarine-0.16.0
+@depend wayland/hyprcursor:hyprcursor-*:hyprcursor-0.1.14
+@depend wayland/hyprgraphics:hyprgraphics-*:hyprgraphics-0.8.0
+@depend wayland/hyprland-guiutils:hyprland-guiutils-*:hyprland-guiutils-0.2.2
+@depend wayland/hyprlang:hyprlang-*:hyprlang-0.6.8
+@depend wayland/hyprutils:hyprutils-*:hyprutils-0.14.5
+@depend wayland/hyprwire:hyprwire-*:hyprwire-0.3.1
+@depend wayland/libei:libei-*:libei-1.6.0
+@depend wayland/libinput-openbsd:libinput-openbsd-*:libinput-openbsd-1.30.2p2
+@depend wayland/wayland:wayland-*:wayland-1.26.0
+@depend wayland/xwayland:xwayland-*:xwayland-24.1.13
+@depend x11/xcb-util-errors:xcb-util-errors-*:xcb-util-errors-1.0.1p2
+@depend x11/xkbcommon:libxkbcommon-*:libxkbcommon-1.13.2
+@wantlib EGL.2.0
+@wantlib GL.19.2
+@wantlib GLESv2.3.0
+@wantlib SPIRV.6.0
+@wantlib Xcursor.5.1
+@wantlib absl_base.9.0
+@wantlib absl_base_cpu_detect.9.0
+@wantlib absl_city.9.0
+@wantlib absl_civil_time.9.0
+@wantlib absl_cord.9.0
+@wantlib absl_cord_internal.9.0
+@wantlib absl_cordz_functions.9.0
+@wantlib absl_cordz_handle.9.0
+@wantlib absl_cordz_info.9.0
+@wantlib absl_crc32c.9.0
+@wantlib absl_crc_cord_state.9.0
+@wantlib absl_crc_internal.9.0
+@wantlib absl_debugging_internal.9.0
+@wantlib absl_decode_rust_punycode.9.0
+@wantlib absl_demangle_internal.9.0
+@wantlib absl_demangle_rust.9.0
+@wantlib absl_examine_stack.9.0
+@wantlib absl_exponential_biased.9.0
+@wantlib absl_flags_commandlineflag.9.0
+@wantlib absl_flags_commandlineflag_internal.9.0
+@wantlib absl_flags_config.9.0
+@wantlib absl_flags_internal.9.0
+@wantlib absl_flags_marshalling.9.0
+@wantlib absl_flags_private_handle_accessor.9.0
+@wantlib absl_flags_program_name.9.0
+@wantlib absl_flags_reflection.9.0
+@wantlib absl_graphcycles_internal.9.0
+@wantlib absl_hardening.9.0
+@wantlib absl_hash.9.0
+@wantlib absl_hashtablez_sampler.9.0
+@wantlib absl_int128.9.0
+@wantlib absl_kernel_timeout_internal.9.0
+@wantlib absl_leak_check.9.0
+@wantlib absl_log_entry.9.0
+@wantlib absl_log_globals.9.0
+@wantlib absl_log_internal_check_op.9.0
+@wantlib absl_log_internal_conditions.9.0
+@wantlib absl_log_internal_fnmatch.9.0
+@wantlib absl_log_internal_format.9.0
+@wantlib absl_log_internal_globals.9.0
+@wantlib absl_log_internal_log_sink_set.9.0
+@wantlib absl_log_internal_message.9.0
+@wantlib absl_log_internal_nullguard.9.0
+@wantlib absl_log_internal_proto.9.0
+@wantlib absl_log_internal_structured_proto.9.0
+@wantlib absl_log_severity.9.0
+@wantlib absl_log_sink.9.0
+@wantlib absl_malloc_internal.9.0
+@wantlib absl_raw_hash_set.9.0
+@wantlib absl_raw_logging_internal.9.0
+@wantlib absl_source_location.9.0
+@wantlib absl_spinlock_wait.9.0
+@wantlib absl_stacktrace.9.0
+@wantlib absl_str_format_internal.9.0
+@wantlib absl_strerror.9.0
+@wantlib absl_strings.9.0
+@wantlib absl_strings_internal.9.0
+@wantlib absl_symbolize.9.0
+@wantlib absl_synchronization.9.0
+@wantlib absl_throw_delegate.9.0
+@wantlib absl_time.9.0
+@wantlib absl_time_zone.9.0
+@wantlib absl_tracing_internal.9.0
+@wantlib absl_utf8_for_code_point.9.0
+@wantlib absl_vlog_config_internal.9.0
+@wantlib aquamarine.0.0
+@wantlib c++.13.0
+@wantlib c++abi.10.0
+@wantlib c.104.0
+@wantlib cairo.13.6
+@wantlib canberra.2.0
+@wantlib drm.7.13
+@wantlib eis.0.3
+@wantlib epoll-shim.0.1
+@wantlib ereadline.4.0
+@wantlib execinfo.5.0
+@wantlib gbm.0.6
+@wantlib gio-2.0.4200.23
+@wantlib glib-2.0.4201.16
+@wantlib glslang-default-resource-limits.0.1
+@wantlib glslang.11.0
+@wantlib gobject-2.0.4200.23
+@wantlib harfbuzz.19.2
+@wantlib hyprcursor.0.0
+@wantlib hyprgraphics.0.0
+@wantlib hyprlang.0.0
+@wantlib hyprutils.0.0
+@wantlib hyprwire.0.0
+@wantlib input.0.3
+@wantlib intl.8.2
+@wantlib lcms2.3.0
+@wantlib lib/inotify/inotify.4.0
+@wantlib lua5.5.5.5
+@wantlib m.10.1
+@wantlib muparser.1.0
+@wantlib pango-1.0.3801.8
+@wantlib pangocairo-1.0.3801.4
+@wantlib pixman-1.46.4
+@wantlib pthread.28.1
+@wantlib re2.5.0
+@wantlib udis86.1.0
+@wantlib uuid.14.1
+@wantlib wayland-server.0.5
+@wantlib xcb-composite.1.0
+@wantlib xcb-errors.0.0
+@wantlib xcb-icccm.4.0
+@wantlib xcb-render.1.1
+@wantlib xcb-res.1.1
+@wantlib xcb-xfixes.2.0
+@wantlib xcb.4.1
+@wantlib xkbcommon.4.2
+@cwd /usr/local
+@bin bin/Hyprland
+@sha K17d+8qS94Q1cxAdMB0LMod8RlH2gKMs7tcPLgkGTxg=
+@size 23012712
+@ts 1797491268
+@bin bin/hyprctl
+@sha orHIZENWeocfcYufln6iB/qSSthrlRAQd93gZKBifZM=
+@size 309336
+@ts 1797491275
+bin/hyprland
+@symlink /usr/local/bin/Hyprland
+@bin bin/start-hyprland
+@sha FuRjM6GKy7DEJ1d4/EqhkO8cKxCm51dg+mPDZ91kFu4=
+@size 319304
+@ts 1797491285
+include/hyprland/
+include/hyprland/protocols/
+include/hyprland/protocols/alpha-modifier-v1.hpp
+@sha Ef8mXDdPgWNBBSwd3X2/U63AMcSyMGcP5BOyALUiY8A=
+@size 5727
+@ts 1797489911
+include/hyprland/protocols/color-management-v1.hpp
+@sha jsGKi1b5v1AH6w6WG8w3QG0Sopf74isLrU7IwwMjL7k=
+@size 29748
+@ts 1797489911
+include/hyprland/protocols/commit-timing-v1.hpp
+@sha mUmRgfxKAyg5eLjCQ5fkG/unz/dTGblQDqhxT9PJN88=
+@size 5820
+@ts 1797489911
+include/hyprland/protocols/content-type-v1.hpp
+@sha ySBvZXwWrkbLA2wm+7crhJVWYVTvg0+VHqtLtQwJBxA=
+@size 5848
+@ts 1797489911
+include/hyprland/protocols/cursor-shape-v1.hpp
+@sha Ia5UGVpayAmlx+kYdCLzRHQzSMuKhdxHQh5k2WPnElQ=
+@size 7834
+@ts 1797489911
+include/hyprland/protocols/drm-lease-v1.hpp
+@sha ZEkuVSX9vLGA7S3DHNUIIihXco79NHdj4bE0L5Afohw=
+@size 10042
+@ts 1797489911
+include/hyprland/protocols/ext-background-effect-v1.hpp
+@sha krlv4w2+C1G8o+drePFcCUF8JQ7t36ekP2j3/g0Tgmg=
+@size 6407
+@ts 1797489911
+include/hyprland/protocols/ext-data-control-v1.hpp
+@sha +VNqrBDcaTvZ2CWIJ2j88R0uVmdMtDpqKQLEv6K7iNY=
+@size 10915
+@ts 1797489911
+include/hyprland/protocols/ext-foreign-toplevel-list-v1.hpp
+@sha Z3rWfPexRitDKpv5cPjHg4YKsduMIswR9+EX+PkHvBI=
+@size 6046
+@ts 1797489911
+include/hyprland/protocols/ext-idle-notify-v1.hpp
+@sha AQcEhQ6X+2Rmq1bMxpexSlHgS6WYnihMFBPh0XzN6IQ=
+@size 5752
+@ts 1797489911
+include/hyprland/protocols/ext-image-capture-source-v1.hpp
+@sha 4hkz7LxpZjLhbVq60WT4V9gsU0+ywM83Hx20i//CCfM=
+@size 8060
+@ts 1797489911
+include/hyprland/protocols/ext-image-copy-capture-v1.hpp
+@sha O8vfWT0qRawZ8hdRWUR2XgjaQzHziSDLWQEpI/llZZ4=
+@size 13011
+@ts 1797489911
+include/hyprland/protocols/ext-session-lock-v1.hpp
+@sha /kwHT6nhmWeChRE3hzCsRs+PKX2RZXOQCrlM9Jdl3Wg=
+@size 8420
+@ts 1797489911
+include/hyprland/protocols/ext-workspace-v1.hpp
+@sha +DWydnCkbb97/u+CCn82bOKsEGTpXt/PxsP2vML3bto=
+@size 10119
+@ts 1797489911
+include/hyprland/protocols/fifo-v1.hpp
+@sha bw1CflboA28x+riBz/JhgD837MlkDsfS5Lw1VKTeL6g=
+@size 5483
+@ts 1797489911
+include/hyprland/protocols/fractional-scale-v1.hpp
+@sha ZooYS1nVocQkY8XNGXtNstnACAP5ULzrVepYD91vXSo=
+@size 5654
+@ts 1797489911
+include/hyprland/protocols/hyprland-ctm-control-v1.hpp
+@sha sniOfT/y3pNrnMpqP+5nm8drwyXeqK67Cw8BBMlkHd8=
+@size 4556
+@ts 1797489911
+include/hyprland/protocols/hyprland-focus-grab-v1.hpp
+@sha ArnOzkBavt0BIjZSYpIESbpbbZNeVuDELEhuMPYdeMc=
+@size 6306
+@ts 1797489911
+include/hyprland/protocols/hyprland-global-shortcuts-v1.hpp
+@sha LANOCzwZSSS19KAtdZ+VZ5nbDrKWOBhcjem0LhnlK+k=
+@size 6423
+@ts 1797489911
+include/hyprland/protocols/hyprland-input-capture-v1.hpp
+@sha VA0c6ZgOMZ+7N3/6eGsoY3LLiImHcwR07vuLQVHvkc4=
+@size 7127
+@ts 1797489911
+include/hyprland/protocols/hyprland-lock-notify-v1.hpp
+@sha ZlLhy+02v9FHUcV4Yd/+rn2HVxOXbBRxgtFH9eWRgCY=
+@size 5978
+@ts 1797489911
+include/hyprland/protocols/hyprland-surface-v1.hpp
+@sha 1RGj8dM1PwekZ7/wPJ0LOVo82KBJS7NVYpLuKdWR534=
+@size 6378
+@ts 1797489911
+include/hyprland/protocols/hyprland-toplevel-export-v1.hpp
+@sha Yizr3D03ddsFRHy3K9XRrSokrxVSVlJ4gh0ehQSOVWI=
+@size 7572
+@ts 1797489911
+include/hyprland/protocols/hyprland-toplevel-mapping-v1.hpp
+@sha DxAiXR8Zljae4ut8G3SK7S9CS2dNmhgj7La8tlfDEHM=
+@size 6654
+@ts 1797489911
+include/hyprland/protocols/hyprland-workspace-image-capture-source-v1.hpp
+@sha kHPJIBJO/kn5kyfD8FoF7iVHsa4s6Y4MobzUK8CuV3c=
+@size 4877
+@ts 1797489911
+include/hyprland/protocols/idle-inhibit-unstable-v1.hpp
+@sha jxsVocUWugCrECN9PXehCPNR0lq3op02Sic7Yqts804=
+@size 5407
+@ts 1797489911
+include/hyprland/protocols/input-method-unstable-v2.hpp
+@sha qkkVEgDfhzmD+Lkyo6JyPzmWzLXOpVuT2ma6uaOGaNg=
+@size 11579
+@ts 1797489911
+include/hyprland/protocols/kde-server-decoration.hpp
+@sha LWg7I86ZnKv/JOjP2k+FdcZd2QK1vKGonJ7DAWErAA8=
+@size 5150
+@ts 1797489911
+include/hyprland/protocols/keyboard-shortcuts-inhibit-unstable-v1.hpp
+@sha oIdsyZJtWd6Zg2X5NDgxwfmT2UiX3btBVfKXFWNaA6I=
+@size 6044
+@ts 1797489911
+include/hyprland/protocols/linux-dmabuf-v1.hpp
+@sha bZRCzV9N3cAUY6nlvAFsRSi45urR5bgEBRSnSXhF7hw=
+@size 10278
+@ts 1797489911
+include/hyprland/protocols/linux-drm-syncobj-v1.hpp
+@sha LqrInSIkQJnKSTh15c+2bt4lP0crNxf15fteNHh1kkM=
+@size 8826
+@ts 1797489911
+include/hyprland/protocols/pointer-constraints-unstable-v1.hpp
+@sha Mqjk8hmycaU8MCm2lKfUuPu9OcKwScJGTiuxy3asMmg=
+@size 8766
+@ts 1797489911
+include/hyprland/protocols/pointer-gestures-unstable-v1.hpp
+@sha kPXk4lYg6m42DgeIkrWziGlCfhsorF/CnXpi/fIfgYQ=
+@size 10634
+@ts 1797489911
+include/hyprland/protocols/pointer-warp-v1.hpp
+@sha r5k05kZcg0McFk29nPOu+U9gNe2NMTHIEKAWEZ8USjM=
+@size 3659
+@ts 1797489911
+include/hyprland/protocols/presentation-time.hpp
+@sha r35MjZBiJ1a7twIyVGt0H59O3J0P4CVxNE4SOkNV1xc=
+@size 6009
+@ts 1797489911
+include/hyprland/protocols/primary-selection-unstable-v1.hpp
+@sha 5jJFVjZGO4raCdgvMBTbvrtWBGkCKCUIdMp9dDUfMvM=
+@size 10641
+@ts 1797489911
+include/hyprland/protocols/relative-pointer-unstable-v1.hpp
+@sha czCwW/gLHh2S5vv60hPOA57yfc0lSFnDvSgEZN3UWL0=
+@size 5725
+@ts 1797489911
+include/hyprland/protocols/security-context-v1.hpp
+@sha nUcufrzUQ2H3MnVjmy6WjEutx5uEoX22g7g8eJ2gjDw=
+@size 6352
+@ts 1797489911
+include/hyprland/protocols/single-pixel-buffer-v1.hpp
+@sha f8tSK10K3cIS7EwnJPSWk0YRYD9gskdcMcv4egFTCJw=
+@size 3716
+@ts 1797489911
+include/hyprland/protocols/tablet-v2.hpp
+@sha m/N2FRYdr2yk4CSq+Bd6lH5dXxxIHzztxrCDnJOw0kM=
+@size 24308
+@ts 1797489911
+include/hyprland/protocols/tearing-control-v1.hpp
+@sha ER6z6km5EIL19dnp+yHE2bhhISopskORZUPJNja+geQ=
+@size 5907
+@ts 1797489911
+include/hyprland/protocols/text-input-unstable-v1.hpp
+@sha g94qcTFItmwQh9sKDWYUdJZYeq2Ws458khJQkC+YJ8E=
+@size 10185
+@ts 1797489911
+include/hyprland/protocols/text-input-unstable-v3.hpp
+@sha c00Iawr8+JyrzF9yyJ/mJ6NHBM7F/O/U3vTSSys6tmw=
+@size 10141
+@ts 1797489911
+include/hyprland/protocols/vicinae-hotkey-v1.hpp
+@sha TJJ2slnAkY3Z82CBuYyLziroqggwTa4uVl1fEXWuZaU=
+@size 6586
+@ts 1797489911
+include/hyprland/protocols/viewporter.hpp
+@sha uysx5g6wupsui64602H2KOceNDZtC42sjU98jK7K9MA=
+@size 5725
+@ts 1797489911
+include/hyprland/protocols/virtual-keyboard-unstable-v1.hpp
+@sha bP20O4J9Uj+6k3OIwNOCIYwTPROhQGyMVwmhZWDZ5b8=
+@size 6243
+@ts 1797489911
+include/hyprland/protocols/wayland-drm.hpp
+@sha 0xNkCeVGNQK4pk7E/mgxuiNyECFMI4ipW17mTTvAoz0=
+@size 7086
+@ts 1797489911
+include/hyprland/protocols/wayland.hpp
+@sha 9Gaqjyohb9k3MqrVQ/Uv+aqorIDNJs+gPqIEg4IR8WU=
+@size 54301
+@ts 1797489911
+include/hyprland/protocols/wlr-data-control-unstable-v1.hpp
+@sha id0gnP1FEpBN6bqRViszeeU4kZ56+N1OYagAQJT0rZs=
+@size 10966
+@ts 1797489911
+include/hyprland/protocols/wlr-foreign-toplevel-management-unstable-v1.hpp
+@sha mpy5YZZWRg+U4mnNhQtDuMoiVXjTJhymeMKMXtSEkQ4=
+@size 8058
+@ts 1797489911
+include/hyprland/protocols/wlr-gamma-control-unstable-v1.hpp
+@sha 8MssYqODnWRxSu+nJHJ7TZZGHy066ifFqBBp6D4je3g=
+@size 5855
+@ts 1797489911
+include/hyprland/protocols/wlr-layer-shell-unstable-v1.hpp
+@sha RQ/uRYlmlCoIIwmuGVdev8LQlHhZUMq4gCLP915Cvks=
+@size 8305
+@ts 1797489911
+include/hyprland/protocols/wlr-output-management-unstable-v1.hpp
+@sha /RketP8Wou+NT32oqUOJfQ5auH/SKaIo5exvLOBE500=
+@size 15074
+@ts 1797489911
+include/hyprland/protocols/wlr-output-power-management-unstable-v1.hpp
+@sha VW/NsnRyiVEpMketAsTR+IfCndUBnyx916rCWbLFzqg=
+@size 5906
+@ts 1797489911
+include/hyprland/protocols/wlr-screencopy-unstable-v1.hpp
+@sha dCwNIUW6ewFlPLMV8Cva5HSJpJ5CDjkEFXftV0+HkzY=
+@size 7062
+@ts 1797489911
+include/hyprland/protocols/wlr-virtual-pointer-unstable-v1.hpp
+@sha 6tnXV/jIuyO4DhCxBsPodk6I2HCExnndbpIoDdV3Iig=
+@size 7314
+@ts 1797489911
+include/hyprland/protocols/xdg-activation-v1.hpp
+@sha MfbOsks8HCDEN/sgb46SxaMixtWIU8dmd5x54xwpS60=
+@size 6280
+@ts 1797489911
+include/hyprland/protocols/xdg-decoration-unstable-v1.hpp
+@sha /FTcGgJxt417hvmk4LjiUU/Qj1PvIWQhplQWCUAGk4s=
+@size 6343
+@ts 1797489911
+include/hyprland/protocols/xdg-dialog-v1.hpp
+@sha DX1qzm/l13+PNVqAmGwy+1FDiolragiL7LbXIM86ddA=
+@size 5430
+@ts 1797489911
+include/hyprland/protocols/xdg-foreign-unstable-v2.hpp
+@sha iGsKIDrSanTU9Rpxb6jimsF1+p8Dg5+rtll8lE1dLlk=
+@size 9305
+@ts 1797489911
+include/hyprland/protocols/xdg-output-unstable-v1.hpp
+@sha mk5TUVbFlJgEvcbGIEHim9B2AEDExv2FPltWnitgXsI=
+@size 5629
+@ts 1797489911
+include/hyprland/protocols/xdg-shell.hpp
+@sha mvtjc081bHAQ7TcOT/YOeVTcS0m+OOshudLnjOBiE2I=
+@size 18929
+@ts 1797489911
+include/hyprland/protocols/xdg-system-bell-v1.hpp
+@sha MyOd7rev1mdrww06AQtJPdN6jmljc5aZDFE8J1SltYo=
+@size 3431
+@ts 1797489911
+include/hyprland/protocols/xdg-toplevel-tag-v1.hpp
+@sha nXwKUyxTowhyoFJtPAJGbHxU+iq3s1YThT1WY4vfx5s=
+@size 3812
+@ts 1797489911
+include/hyprland/protocols/xwayland-shell-v1.hpp
+@sha 827uLI2MoDqf5VlmSNjCVC7IFWc+YFkpi3r50KeDSOg=
+@size 5644
+@ts 1797489911
+include/hyprland/protocols/xx-hotkey-v1.hpp
+@sha TknHcKR4yenZyl+EZe4pB6g0y3meVfihK02/o+mm6sk=
+@size 6932
+@ts 1797489911
+include/hyprland/src/
+include/hyprland/src/Compositor.hpp
+@sha 7CeAR7bD8bthhSEqeyHD0EHQDVTkm2b8zUnOZUnmDVo=
+@size 4096
+@ts 1794222346
+include/hyprland/src/SharedDefs.hpp
+@sha 4NLCjWxyAH438RurD1OzPmKpKnTwWaMtCykqRnSDztA=
+@size 1572
+@ts 1794222346
+include/hyprland/src/animation/
+include/hyprland/src/animation/AnimationManager.hpp
+@sha JrL17m23S2F0MnX4M8IlZWvxM/DiU+CTIelaBlrVFyc=
+@size 3121
+@ts 1794222346
+include/hyprland/src/animation/WorkspaceAnimationController.hpp
+@sha d9UFBIQVyC+nEqASrbgIRb/jwiOIyg4vdm5wASde5jE=
+@size 669
+@ts 1794222346
+include/hyprland/src/animation/controller/
+include/hyprland/src/animation/controller/ViewAnimationController.hpp
+@sha J0uYssORH9gItvxcb1tg/0KXpHXNvZOeYizCwiPbJ9o=
+@size 557
+@ts 1794222346
+include/hyprland/src/bell/
+include/hyprland/src/bell/BellPlayer.hpp
+@sha gdq6Tju59unOGzhwaUnaXZKPJx/DjwJH2Gig12e7Ml8=
+@size 382
+@ts 1794222346
+include/hyprland/src/bell/impl/
+include/hyprland/src/bell/impl/Canberra.hpp
+@sha 65QyNaupiXECBB1K0HKG2Iuvt6LBEby+8MIJZ8bVyms=
+@size 680
+@ts 1794222346
+include/hyprland/src/bell/impl/Impl.hpp
+@sha d9Q80nkkQXOK3zuyr8NohguDlZS0pHEjm0FyDwBAbV4=
+@size 316
+@ts 1794222346
+include/hyprland/src/bell/impl/RotatingPlayerThread.hpp
+@sha kdZVbz8g9NCv6AngrlsrDryKOalrmN6cNAdU/FaMrt8=
+@size 1134
+@ts 1794222346
+include/hyprland/src/config/
+include/hyprland/src/config/ConfigManager.hpp
+@sha 3o+arS/+oF5UWeLaIzmrA3XImrwbV2DckRgkKuF1i9U=
+@size 3335
+@ts 1794222346
+include/hyprland/src/config/ConfigValue.hpp
+@sha 9Om8vVCiedw3SSIe0usE5pccY7nTZbpFKarvSjvh+5I=
+@size 2906
+@ts 1794222346
+include/hyprland/src/config/RedirectableConfigValue.hpp
+@sha 3C0fFTY+h6hJTANf0v4M403jeb0xlKhodC5AOZey08Y=
+@size 795
+@ts 1794222346
+include/hyprland/src/config/lua/
+include/hyprland/src/config/lua/ConfigManager.hpp
+@sha JThy525s16rS6EXcUFHk1Jf5SAC4NCBHp92ecEXN+Ew=
+@size 9064
+@ts 1794222346
+include/hyprland/src/config/lua/DefaultConfig.hpp
+@sha cbGre5IS/WYhe7dJHbk3i/iR73y91HTSTu4MGwqitZo=
+@size 656
+@ts 1794222346
+include/hyprland/src/config/lua/Emergency.hpp
+@sha Lao6kFnE4PJhNWp6jEoLeLawQojrxdYbXjp9U/jmdXU=
+@size 1069
+@ts 1794222346
+include/hyprland/src/config/lua/LuaBindings.hpp
+@sha d4e52J3q9EacDv5WRAhNHsckxkLWGm6zvm00OkT1+io=
+@size 198
+@ts 1794222346
+include/hyprland/src/config/lua/LuaCaller.hpp
+@sha FvQOSG+FOXmIC7Hcl/SJYqoY/9wlAEEfX8NcUjYMog0=
+@size 2627
+@ts 1794222346
+include/hyprland/src/config/lua/LuaEventHandler.hpp
+@sha mWv2JO7kFs1YW8jSLVZBeKm/iZqjqFuZwQ2zdwqCO4M=
+@size 2408
+@ts 1794222346
+include/hyprland/src/config/lua/LuaRef.hpp
+@sha OIJaipKDc0hzI6Kw9phuO5bnaU0sN6qBFBMVljRJb1Q=
+@size 891
+@ts 1794222346
+include/hyprland/src/config/lua/bindings/
+include/hyprland/src/config/lua/bindings/Check.hpp
+@sha Bj67iwr2EFKE1g4Hjo0aHsMAwFh9rFnRe1mqQAdv5Hk=
+@size 451
+@ts 1794222346
+include/hyprland/src/config/lua/bindings/LuaBindingsInternal.hpp
+@sha B8s6Oyu1kF/QZ3akdpqaG7I0xifOq5wOlfGjhXTvZn4=
+@size 16443
+@ts 1794222346
+include/hyprland/src/config/lua/layout/
+include/hyprland/src/config/lua/layout/LuaLayoutContext.hpp
+@sha kwxtoFReciVrCKSGd2yyGxW1VLCOhGRGFwbbKqzsGPM=
+@size 446
+@ts 1794222346
+include/hyprland/src/config/lua/layout/LuaLayoutProvider.hpp
+@sha g9ZNvV0qzN9ZATk4QOFqdjcuqxJdG7k9N8OdH3xiRYQ=
+@size 2337
+@ts 1794222346
+include/hyprland/src/config/lua/layout/LuaLayoutTarget.hpp
+@sha iKD8f6xmOA9Zr5z984hO5fmz0iJ21DiC8j7EE22jirY=
+@size 322
+@ts 1794222346
+include/hyprland/src/config/lua/objects/
+include/hyprland/src/config/lua/objects/LuaDevice.hpp
+@sha cQQkeced8/PaKMuq/CQQLWTXZIgBRflFNm0R2CgYrq4=
+@size 428
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaEventSubscription.hpp
+@sha jX3whEnMbDDq+WvkcX0JO0faHMa0QR4rzNHeyDxKn/8=
+@size 332
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaGroup.hpp
+@sha YZxwTka4G6YSIt1ueGoSO1NuaG2viyZdk4Yf7oAC3VI=
+@size 311
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaKeybind.hpp
+@sha b6mBgWqR8s2tU9L40vqnsQty1NoBAk9AaS1FLUt57Zc=
+@size 317
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaLayerRule.hpp
+@sha ZmbksqasiiKYRcsx6r9qyq60xdnfV2tf0cqyyPJ5E+o=
+@size 346
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaLayerSurface.hpp
+@sha fmfWfUx5EIDFsBZ7M/+oQ35d9dreo7N5AwiXl1FOj7k=
+@size 307
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaMonitor.hpp
+@sha uYcBaa6HGhbSGLbPsC6VNwr5Y0hc8px7WJmNXpTZm+g=
+@size 308
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaNotification.hpp
+@sha MdjpUnvYb9pm6ETAOdTDhMMgwcTZ/v2YVGmqZGPXe4E=
+@size 359
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaObjectHelpers.hpp
+@sha ZHx2hzWhEy0/86pCGRVS4S/LgHMTuQxk6oVm2bvSAgk=
+@size 1353
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaTimer.hpp
+@sha 1VT+JVzOH2qbrh9GdzUtYwo6ah4E6tLeUkfOvusoAGo=
+@size 349
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaWindow.hpp
+@sha 7MZ8qAOauR6GoCRa+WXfvixzrxI/WcexE26r/yyIIuY=
+@size 304
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaWindowRule.hpp
+@sha 8RSkHPb5jF9brhInsAM348OpRKxsYRN53d8QeKn9SfI=
+@size 350
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaWorkspace.hpp
+@sha A8lHZmSDm6she95mGpAJh2Ut4IUYFC7G0OaGBpTM5TQ=
+@size 368
+@ts 1794222346
+include/hyprland/src/config/lua/objects/LuaWorkspaceRule.hpp
+@sha XuAG2TVxb4Lk3pF4CButNeKgmzQVaS9IT9CLFJyQQug=
+@size 342
+@ts 1794222346
+include/hyprland/src/config/lua/types/
+include/hyprland/src/config/lua/types/LuaConfigBool.hpp
+@sha pKYUh/QwYTnFDY7A/h/IVQgjZ0ydez86JRcxrJfSJCM=
+@size 737
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigColor.hpp
+@sha eMsfVfQYkMe6GFStXW/1VXEpZYgrYIdvcquxbyMM9kU=
+@size 742
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigCssGap.hpp
+@sha tThczO9VusTJOyBIMJXkMvNXdpT30U1nZjXmUiYu2sw=
+@size 909
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigExpressionVec2.hpp
+@sha 0A1a+So2T3UKhbiHiXdKRSWVZqV5V//ckwsG3jBHzQI=
+@size 782
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigFloat.hpp
+@sha oNYq8UFM8CKxsTz7ZgztmO0O1SOqHVHYGzZEM0CPGXs=
+@size 941
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigFontWeight.hpp
+@sha AwCuVFS6dFRK/jyuUtQ5A0/e4V2BhGghYWyRJvhbGXA=
+@size 813
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigGradient.hpp
+@sha cJJmfm/qYuHRcyTX+mDYY0l6HfT0VtVpEP+CKy2kEno=
+@size 746
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigInt.hpp
+@sha rAnXqvaBv9+ZiZGkkC9wpx7Clu2znxKR4+TdH9Pi+vc=
+@size 1268
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigString.hpp
+@sha p4WQUOyD7LTs7wM8OGK+lVhEit0mZQv4YvnLSMaJxyc=
+@size 1091
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigUtils.hpp
+@sha CIQP8gfWr3WjN7/y6gr7qBIw/FYJdb0peOsKpP4AGV0=
+@size 231
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigValue.hpp
+@sha 2Lyh3Av/FYy78QDgmAUkSKLZfdWmpAZwksvk1rHk/XE=
+@size 1974
+@ts 1794222346
+include/hyprland/src/config/lua/types/LuaConfigVec2.hpp
+@sha wn7YlCCO0F9b0v2wEYOmLkDICb0IJLD4k3QhlnRmn3o=
+@size 1064
+@ts 1794222346
+include/hyprland/src/config/shared/
+include/hyprland/src/config/shared/ConfigErrors.hpp
+@sha Fx7joUjkQ9qmJxmTem3xWzvAOByoC9lirSrj6y6VaTQ=
+@size 2341
+@ts 1794222346
+include/hyprland/src/config/shared/Types.hpp
+@sha M3VWo/vt2j408x9gD0pE1OhfU6BCIPPJDYOU+Y0etjg=
+@size 486
+@ts 1794222346
+include/hyprland/src/config/shared/actions/
+include/hyprland/src/config/shared/actions/ConfigActions.hpp
+@sha p85OW/nFL3IxnZ/Wa7Iy+DbYdPASN5q4k2BP5wLpXAk=
+@size 7444
+@ts 1794222346
+include/hyprland/src/config/shared/animation/
+include/hyprland/src/config/shared/animation/AnimationTree.hpp
+@sha e9kC7JK4AKTCYj3euH1KZ/VeLHxuqSAoCQSDjN5omj8=
+@size 889
+@ts 1794222346
+include/hyprland/src/config/shared/complex/
+include/hyprland/src/config/shared/complex/ComplexDataType.hpp
+@sha 5/7ok742Hm4RECrqxUndjtUn3SwOGlqHn3F7TIIiiC4=
+@size 481
+@ts 1794222346
+include/hyprland/src/config/shared/complex/ComplexDataTypes.hpp
+@sha Z2bA0LTRpc4aJyNBUnuWvqYkOGhvhimGCbEH9MmX3eQ=
+@size 6103
+@ts 1794222346
+include/hyprland/src/config/shared/inotify/
+include/hyprland/src/config/shared/inotify/ConfigWatcher.hpp
+@sha DFLcfIc9UF2vei3KmAEOQcvcqG9gx3uJI/KvoI6qosU=
+@size 1100
+@ts 1794222346
+include/hyprland/src/config/shared/monitor/
+include/hyprland/src/config/shared/monitor/MonitorRule.hpp
+@sha sB0xoW1ftBPq0o9GglOB82pwwpuG7OtYzWM9y/AxovU=
+@size 3148
+@ts 1794222346
+include/hyprland/src/config/shared/monitor/MonitorRuleManager.hpp
+@sha dy85s3hzdXLD/dZWUVzydzVf81aSkWP1owtnCtwmn3U=
+@size 1184
+@ts 1794222346
+include/hyprland/src/config/shared/monitor/Parser.hpp
+@sha P+NA7vsJNnpWjneYaadfV72USVmaxPikG8GcK5Hq4Es=
+@size 1360
+@ts 1794222346
+include/hyprland/src/config/shared/parserUtils/
+include/hyprland/src/config/shared/parserUtils/ParserUtils.hpp
+@sha EVOT59facbTB5YV5ejPqY+DUdZe3IHyo+ymJCWUexks=
+@size 252
+@ts 1794222346
+include/hyprland/src/config/shared/workspace/
+include/hyprland/src/config/shared/workspace/WorkspaceRule.hpp
+@sha fjYDgKx94wcRB+uwjtd/BjHxMtyyeqTuYPlxwFqqQ84=
+@size 1810
+@ts 1794222346
+include/hyprland/src/config/shared/workspace/WorkspaceRuleManager.hpp
+@sha qB0ymv4c4NAotAnfQxdv9svgGVsumxKH2CkfF5S2cCs=
+@size 1544
+@ts 1794222346
+include/hyprland/src/config/supplementary/
+include/hyprland/src/config/supplementary/executor/
+include/hyprland/src/config/supplementary/executor/Executor.hpp
+@sha ND45E08141VOUkIiGa7cq04XM4AOa2Wvqz+oq1TFUXw=
+@size 2055
+@ts 1794222346
+include/hyprland/src/config/supplementary/jeremy/
+include/hyprland/src/config/supplementary/jeremy/Jeremy.hpp
+@sha 0CwGjy3NBL3k1W+p/+859CzhbPS2BGzbGhuK6LFs6Mk=
+@size 530
+@ts 1794222346
+include/hyprland/src/config/supplementary/propRefresher/
+include/hyprland/src/config/supplementary/propRefresher/PropRefresher.hpp
+@sha N6yq8Wok3P6J0HAoGLgtMA0Npeke8bpHSU9/0qsK8tA=
+@size 1322
+@ts 1794222346
+include/hyprland/src/config/values/
+include/hyprland/src/config/values/ConfigValues.hpp
+@sha aOyzd+uvTCMyHQjhpDazRNnq3Pf9otGMiXimh0ZpVOg=
+@size 6129
+@ts 1794222346
+include/hyprland/src/config/values/types/
+include/hyprland/src/config/values/types/BoolValue.hpp
+@sha v28Nw73x3LIw4sfl7A7MpxT6UHv3k1kI6D9XDCWpNj8=
+@size 837
+@ts 1794222346
+include/hyprland/src/config/values/types/ColorValue.hpp
+@sha WHFxGOYY9QtP8+kqnmpwT/8EgthZvxUxih9r2Ujb8/4=
+@size 847
+@ts 1794222346
+include/hyprland/src/config/values/types/CssGapValue.hpp
+@sha NXCUBB0ZLBFxBpQMTcluinwZMYLJdPrX7HlJ1d0njDk=
+@size 1145
+@ts 1794222346
+include/hyprland/src/config/values/types/FloatValue.hpp
+@sha ontK+5BXazBxhNhD/PHNHQ0sfDXzXHtacO/rtcqdCos=
+@size 1067
+@ts 1794222346
+include/hyprland/src/config/values/types/FontWeightValue.hpp
+@sha +yUFMOxytCLliAuGSEGEDrwfJvxn9VZla7hnN3Q2Ogc=
+@size 999
+@ts 1794222346
+include/hyprland/src/config/values/types/GradientValue.hpp
+@sha t5avFAH/k3KehdVav/7ob2iwj1a4+4VYzDE6Lyme9to=
+@size 946
+@ts 1794222346
+include/hyprland/src/config/values/types/IValue.hpp
+@sha JLSNTmzYJvbgLMvh7o0NHmVdsCnVLa3AbhrIJuhzClQ=
+@size 987
+@ts 1794222346
+include/hyprland/src/config/values/types/IntValue.hpp
+@sha mmTx08+biUR1QZEYQUjuVsZqWDMU0pB85mZIXgZRzwE=
+@size 1623
+@ts 1794222346
+include/hyprland/src/config/values/types/StringValue.hpp
+@sha uBMjePa5206yrkv1dsG/kmpT8cosvcwyPpGTRtKd9Dg=
+@size 1514
+@ts 1794222346
+include/hyprland/src/config/values/types/Vec2Value.hpp
+@sha 2F1Ocwr/vSrORK4ugLZfk8jv0talgpP9jt1j7wv5oD0=
+@size 1480
+@ts 1794222346
+include/hyprland/src/debug/
+include/hyprland/src/debug/Overlay.hpp
+@sha SZapNNErcapisBi9TJcVYtqr/9NwUcdS0Vb/8ZjvlzE=
+@size 3192
+@ts 1794222346
+include/hyprland/src/debug/TracyDefines.hpp
+@sha E93dQbZp4z97WkafOn3lIS+dEAke1/Vki2e1HPkClJQ=
+@size 570
+@ts 1794222346
+include/hyprland/src/debug/crash/
+include/hyprland/src/debug/crash/CrashReporter.hpp
+@sha wEBVIAJDFrnnCMGCKspFiq0g/BEC7gmVOdGjd5jOc2Q=
+@size 80
+@ts 1794222346
+include/hyprland/src/debug/crash/SignalSafe.hpp
+@sha NAmTig8JSA9ZqhAfXdQ5qziT0EC1xa+SqeGV2npAG5Y=
+@size 5306
+@ts 1794222346
+include/hyprland/src/debug/log/
+include/hyprland/src/debug/log/Logger.hpp
+@sha lH+ZYKzyRgsKSLclFT2vyAPpuW/nI4fHfLYWq6f2XzU=
+@size 3056
+@ts 1794222346
+include/hyprland/src/debug/log/RollingLogFollow.hpp
+@sha JRAHraSg1XJV0ITryB5WsOvIsTWHq2e3jZLayTpnWn4=
+@size 1891
+@ts 1794222346
+include/hyprland/src/defines.hpp
+@sha Rad+nYnbc3WjbqouW5h2Y879rP3NAiQ1oESQUi7ZQAQ=
+@size 277
+@ts 1794222346
+include/hyprland/src/desktop/
+include/hyprland/src/desktop/DesktopTypes.hpp
+@sha NKTGj06MKUOGh974cXpOiRKAl1IOp9Ain8NaM4H3y/0=
+@size 1117
+@ts 1794222346
+include/hyprland/src/desktop/history/
+include/hyprland/src/desktop/history/WindowHistoryTracker.hpp
+@sha mK/G0R2vNBHfGJlM/0jo+j6zXDli+mlCHVOzRWJxUrQ=
+@size 874
+@ts 1794222346
+include/hyprland/src/desktop/history/WorkspaceHistoryTracker.hpp
+@sha f7WWUcPncWXxfBLkDi39iKvvC5fm9vGoQDzc814eOac=
+@size 1240
+@ts 1794222346
+include/hyprland/src/desktop/reserved/
+include/hyprland/src/desktop/reserved/ReservedArea.hpp
+@sha YiLRFBjK4QULNPB+rd1vf8JbTI2Sv3gBLunpShFZ6Zo=
+@size 1498
+@ts 1794222346
+include/hyprland/src/desktop/rule/
+include/hyprland/src/desktop/rule/Engine.hpp
+@sha 7hsOZMlwxiraIRCTXeSvtLgCODgkRzJSDCaV3VDn3hk=
+@size 707
+@ts 1794222346
+include/hyprland/src/desktop/rule/Rule.hpp
+@sha Km/S0Xo+9+vHQ0vhICL/W0hqa2A5V2y0vbG2iAYXjew=
+@size 3505
+@ts 1794222346
+include/hyprland/src/desktop/rule/RuleWithEffects.hpp
+@sha DJ0rGBx849IZ2sx34bFDWTxrasbvY+qGEe54hQsipVo=
+@size 1711
+@ts 1794222346
+include/hyprland/src/desktop/rule/effect/
+include/hyprland/src/desktop/rule/effect/EffectContainer.hpp
+@sha G5lfG9tFcZtFfJAV//gYt6ankgHkGnRoSyufHpnTvAA=
+@size 2483
+@ts 1794222346
+include/hyprland/src/desktop/rule/layerRule/
+include/hyprland/src/desktop/rule/layerRule/LayerRule.hpp
+@sha VJoaR+E6+54vjhFA5XWZYSnahMK8iv+8Tc7UWb7/6hY=
+@size 1125
+@ts 1794222346
+include/hyprland/src/desktop/rule/layerRule/LayerRuleApplicator.hpp
+@sha 9ixFqXf6bdXE3O8kXnkcVqM9xKE26icEaW9jEvQGsP4=
+@size 3844
+@ts 1794222346
+include/hyprland/src/desktop/rule/layerRule/LayerRuleEffectContainer.hpp
+@sha 2bheuf7pfUC3TdVPPkF82eHjDjBmZ5QtTLRRgESYy30=
+@size 881
+@ts 1794222346
+include/hyprland/src/desktop/rule/matchEngine/
+include/hyprland/src/desktop/rule/matchEngine/BoolMatchEngine.hpp
+@sha KmIGZxuJKcl7v2LJMp78k4Bxx13YsOAMYgOr1Dz4RMo=
+@size 321
+@ts 1794222346
+include/hyprland/src/desktop/rule/matchEngine/IntMatchEngine.hpp
+@sha /FQAGzMaCSgBGfp2qhnG0+Nsn/TyFWKKB/aWo2lYePU=
+@size 312
+@ts 1794222346
+include/hyprland/src/desktop/rule/matchEngine/MatchEngine.hpp
+@sha 3S6kyaY1g6Qlq++gc9zzmgCZBadRT04hvThJYUD9tYI=
+@size 662
+@ts 1794222346
+include/hyprland/src/desktop/rule/matchEngine/RegexMatchEngine.hpp
+@sha G9KEorz3boBqcsiS3/27qT/hgRmO8j5XaaicYqW5kJk=
+@size 483
+@ts 1794222346
+include/hyprland/src/desktop/rule/matchEngine/TagMatchEngine.hpp
+@sha 2et/Q6fTXGxDqqbj7AXKtzZjVF/uA1fFfMe5mzH3gA8=
+@size 352
+@ts 1794222346
+include/hyprland/src/desktop/rule/matchEngine/WorkspaceMatchEngine.hpp
+@sha B0kVBfZbdH0x31Rxpz1oMhkbmQt4q0rjYlDsZKBYboM=
+@size 364
+@ts 1794222346
+include/hyprland/src/desktop/rule/utils/
+include/hyprland/src/desktop/rule/utils/SetUtils.hpp
+@sha 4jcdMaXfYsmCfiCx9s4G8LZHPmXL3Tj3d4G84Eu4ZG0=
+@size 386
+@ts 1794222346
+include/hyprland/src/desktop/rule/windowRule/
+include/hyprland/src/desktop/rule/windowRule/WindowRule.hpp
+@sha f1in44IslGPHOPnv/oy9T4tHIRb1cK5dNh4SDfRzirg=
+@size 2698
+@ts 1794222346
+include/hyprland/src/desktop/rule/windowRule/WindowRuleApplicator.hpp
+@sha BOYFzuRwJB+V5iSbMK1gFSX0o58vR8LvcGJ24Nk8PNE=
+@size 10085
+@ts 1794222346
+include/hyprland/src/desktop/rule/windowRule/WindowRuleEffectContainer.hpp
+@sha FA3z5QOmGX57TOKgOKE3NgQx9IowDS8i2Gatdk2+GP4=
+@size 2898
+@ts 1794222346
+include/hyprland/src/desktop/state/
+include/hyprland/src/desktop/state/Fadeout.hpp
+@sha t7Hu2yqMMS3D8Pfl+CJ/LaH9nrHbFCHgq0jmlwftzO0=
+@size 3056
+@ts 1794222346
+include/hyprland/src/desktop/state/FadingOutState.hpp
+@sha zxXBnRDCGoYx7Cc5Rb7tCjSptPUEWIMPHDNzpCeadTU=
+@size 971
+@ts 1794222346
+include/hyprland/src/desktop/state/FloatState.hpp
+@sha WArcVYBC8Lnx0Quvw7XOF3ChSDgskMdkqN40QvrtA3s=
+@size 1745
+@ts 1794222346
+include/hyprland/src/desktop/state/FocusState.hpp
+@sha igjrGw7mhSMZcKX+eN5DKO+4U2k90sbyPFcZ68IYKig=
+@size 2677
+@ts 1794222346
+include/hyprland/src/desktop/state/GlobalWindowController.hpp
+@sha w8CSkaNH6sAgKYJnLDHXFciV4iEZvcDhluFZIZmGkJY=
+@size 365
+@ts 1794222346
+include/hyprland/src/desktop/state/LayerFadeout.hpp
+@sha LDkiHLqqoiWngWMfnhy17b69RJZ4mD8mgi4wdI94lgs=
+@size 1003
+@ts 1794222346
+include/hyprland/src/desktop/state/LayerState.hpp
+@sha UOJptxoaVfviyGtFvplTBWYYAKTRpz42/smJqLLk65E=
+@size 601
+@ts 1794222346
+include/hyprland/src/desktop/state/OtherViewState.hpp
+@sha vTr+bN+Jj4wbKJKB3uRUXg2UFoA+qoA8/RarB5fb2VU=
+@size 621
+@ts 1794222346
+include/hyprland/src/desktop/state/PopupFadeout.hpp
+@sha emy+J/elCU/H40xyft1m13z5Ja3pPVDQYf51DAJ229g=
+@size 1060
+@ts 1794222346
+include/hyprland/src/desktop/state/ViewHitTester.hpp
+@sha Ebzeu4GR8RZq/Dt8X893FXkgzLz7ldg0+O88VqjcbUc=
+@size 1598
+@ts 1794222346
+include/hyprland/src/desktop/state/ViewQuery.hpp
+@sha 5wN+aVpI47hW8sQihSJdsD9iqkG09pRTnbS2W+Vzan4=
+@size 2037
+@ts 1794222346
+include/hyprland/src/desktop/state/ViewState.hpp
+@sha mgZdGmzaj+x3o/iYwaBvGl77mEeAS+xGKjvXVzHrb/I=
+@size 539
+@ts 1794222346
+include/hyprland/src/desktop/state/ViewStateTracker.hpp
+@sha 09oxUeRgTsDuBio/i2eXU0UcF9M+4X/kYHI+5nZb+38=
+@size 638
+@ts 1794222346
+include/hyprland/src/desktop/state/WindowFadeout.hpp
+@sha /S/vTIAXK83Ubt9ALG2XP4p1kqeB1aT/f3cHpUsZyTI=
+@size 1255
+@ts 1794222346
+include/hyprland/src/desktop/state/WindowQuery.hpp
+@sha a++KyumzxOpH1c9Ddpk27AO7+E10FuDN1fEpJ2rThm0=
+@size 1458
+@ts 1794222346
+include/hyprland/src/desktop/state/WindowState.hpp
+@sha Olg43LXHknag9ysIIKdryPwGKTMplMzNr3jNa6TnDsw=
+@size 1278
+@ts 1794222346
+include/hyprland/src/desktop/types/
+include/hyprland/src/desktop/types/MultiAnimatedVariable.hpp
+@sha gDr82EeOJpXyTspCZfo/8NKzEI6U+oFJUgOzHYRZeTo=
+@size 5040
+@ts 1794222346
+include/hyprland/src/desktop/types/OverridableVar.hpp
+@sha TREclbFRM8qPb4pXn+NvllKnKY0DHEXYTYNXZnDAZQE=
+@size 5510
+@ts 1794222346
+include/hyprland/src/desktop/view/
+include/hyprland/src/desktop/view/GlobalViewMethods.hpp
+@sha V3sICdXy/r0fFdm853tx8h6Jyr7u8261EMggriSjT5o=
+@size 193
+@ts 1794222346
+include/hyprland/src/desktop/view/Group.hpp
+@sha hrMiCQdnPhMR8BkMrPiYr63zNhFPQZR875Hsyg5mZvw=
+@size 2505
+@ts 1794222346
+include/hyprland/src/desktop/view/LayerSurface.hpp
+@sha 2u4zBlG4bRJF/rZ8SpKdMDDZUghfqgryhJ0xTlN8QH0=
+@size 5029
+@ts 1794222346
+include/hyprland/src/desktop/view/Popup.hpp
+@sha F2EmZKP54wVTSL+VApFa96nWoWrttrAvkZMh6Sn8sJY=
+@size 6501
+@ts 1794222346
+include/hyprland/src/desktop/view/SessionLock.hpp
+@sha qPVlfkrjscFPh9ZNsIVzB9pxuvtrLBx/WylZAEt6V24=
+@size 1389
+@ts 1794222346
+include/hyprland/src/desktop/view/Subsurface.hpp
+@sha xbMbgZxQu8aJjuOqltyarNdm8FKkEAA/YJfV3cHHF34=
+@size 4062
+@ts 1794222346
+include/hyprland/src/desktop/view/View.hpp
+@sha cntjMXu6W+GDgnNgzo0CAoLKA5Oo05I+uw1vMYaEFEk=
+@size 1416
+@ts 1794222346
+include/hyprland/src/desktop/view/WLSurface.hpp
+@sha SYuIJr20iklgNrrHvP2llQntqLUR6ZdQgGK4k5Oo1d8=
+@size 3836
+@ts 1794222346
+include/hyprland/src/desktop/view/animationControllers/
+include/hyprland/src/desktop/view/animationControllers/LayerSurfaceAnimationController.hpp
+@sha zNNsYpNse0qCUpP0ZalA52oZa/abFqYJqAQE46MMJwE=
+@size 790
+@ts 1794222346
+include/hyprland/src/desktop/view/animationControllers/PopupAnimationController.hpp
+@sha YjmS+pZsKnxR7f5EPz5fSklrEgpDF+oqI6pYK84y0Ic=
+@size 741
+@ts 1794222346
+include/hyprland/src/desktop/view/animationControllers/WindowAnimationController.hpp
+@sha uLWcG5cs0LMlZcE0+c8vosWFAOtbtE+dtn3voA+zUH8=
+@size 747
+@ts 1794222346
+include/hyprland/src/desktop/view/focusable/
+include/hyprland/src/desktop/view/focusable/FocusBlockReasons.hpp
+@sha uW9CNqL3pUjyGxNflH7LK1gpfPqdF3f8pRV7BwHFMw4=
+@size 613
+@ts 1794222346
+include/hyprland/src/desktop/view/focusable/Focusable.hpp
+@sha 3fq57HVbir26fYpM9racEexTHRBcPf6Xat7HcGjDq0Y=
+@size 886
+@ts 1794222346
+include/hyprland/src/desktop/view/popup/
+include/hyprland/src/desktop/view/popup/PopupBackend.hpp
+@sha b2MvEKkzl90fMlAJkcyyBlNZmJmOMWQpHRlmsAMixco=
+@size 1671
+@ts 1794222346
+include/hyprland/src/desktop/view/popup/WaylandPopupBackend.hpp
+@sha rz2Mwl7XVPeST95e4eSURsH7o4V1A4upvqkRbsfIRPQ=
+@size 1342
+@ts 1794222346
+include/hyprland/src/desktop/view/surfaceTree/
+include/hyprland/src/desktop/view/surfaceTree/PopupOwner.hpp
+@sha hm4/1TmySd7caWqyRrlwwCooDklhOnakerD/FVFU8ds=
+@size 627
+@ts 1794222346
+include/hyprland/src/desktop/view/surfaceTree/SubsurfaceOwner.hpp
+@sha sePy/MAcaWuNLTYzQWsHPMfIW0hh4EGzlQHH98yYcmQ=
+@size 595
+@ts 1794222346
+include/hyprland/src/desktop/view/types/
+include/hyprland/src/desktop/view/types/AlphaModifiable.hpp
+@sha qAxDMl3A2lnDu+CEYYode9saRgxwOTWExEVWa6/euQc=
+@size 848
+@ts 1794222346
+include/hyprland/src/desktop/view/types/ClientMappable.hpp
+@sha PNkRUig3k5H8DwY892ZnlT7o3LtNY9lOERxTtk96qvA=
+@size 236
+@ts 1794222346
+include/hyprland/src/desktop/view/types/Geometric.hpp
+@sha v0SyGxeZmYbHZU1TK7Z7G2M1cUSqwOeZkaT2+CJmTLQ=
+@size 765
+@ts 1794222346
+include/hyprland/src/desktop/view/types/GeometricAnimated.hpp
+@sha 7srAjSi2XktKo8AZusQQ7GDvDYveHevYWgxI2UZVR8Y=
+@size 683
+@ts 1794222346
+include/hyprland/src/desktop/view/types/GeometricMovable.hpp
+@sha avGpOJHz4OwC4QUwkEooTuZY1SR8ANUtEHV9NMGpjVE=
+@size 410
+@ts 1794222346
+include/hyprland/src/desktop/view/types/GeometricMovableAnimated.hpp
+@sha jc9uhqeOsOS9LHGiiTKdj/73ykAM9pcd1OdEujhJk5Q=
+@size 1097
+@ts 1794222346
+include/hyprland/src/desktop/view/types/GeometricMovableStatic.hpp
+@sha 2f7bdiYQug57SKTQH+iiUxYV8DncpzKJ0qV6h1HOVf0=
+@size 718
+@ts 1794222346
+include/hyprland/src/desktop/view/types/GeometricStatic.hpp
+@sha e0QBK4g97PePPcjeA9mryrUfBwywjy70+aUq48aGEZU=
+@size 548
+@ts 1794222346
+include/hyprland/src/desktop/view/window/
+include/hyprland/src/desktop/view/window/FloatingOffset.hpp
+@sha YoZZWapk7P9StH/hZ7+JSb9rCfB2Su3g8QJdVYgzbLI=
+@size 688
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WaylandBackend.hpp
+@sha CIr0fcmvHtHzT98VW71HWz2XlyK9hlTMg9GOa0VOON8=
+@size 4070
+@ts 1794222346
+include/hyprland/src/desktop/view/window/Window.hpp
+@sha YCNDyGTt06uMHFTSuddsFYcvlq/gEIg4lB2ZcLY/EF4=
+@size 15762
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WindowBackend.hpp
+@sha jWLP84AeBiIENzkGqLLtqvwQ/Sk31C9vLmYpEIVsCak=
+@size 7072
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WindowEffectsController.hpp
+@sha NTByoviMjFNY47PXxmVJArMkdx35kGrnPi9bltRMxZ4=
+@size 2804
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WindowFullscreenPolicy.hpp
+@sha d3RMVwjLNESQ5uRwuTOEksX83dItLeP3e9GNqtWrZc8=
+@size 2643
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WindowGroupMembership.hpp
+@sha jfDNVFxo25ylhlCIv6sButE0QPKgCjDXVSD0ytjFRfY=
+@size 1389
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WindowMetadata.hpp
+@sha Tmmlsdip4l/VFFkak3K+0aIhsA1kJI7NgPF/ZWH/7MI=
+@size 1096
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WindowPresentation.hpp
+@sha 1QrMGP4PmqfFR+RqlXp7KcLWN7gG4fwNY7LURozPxZs=
+@size 6880
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WindowStateTracker.hpp
+@sha 7PdIKSYXcwA3BfaHEh+yTU9bb0Tq3lIYGok9Z686E2A=
+@size 918
+@ts 1794222346
+include/hyprland/src/desktop/view/window/WindowSwallowController.hpp
+@sha zdbiDVmOxIXGpDM17uTfXV1X1Qzo3LTxb1umXXXyq2M=
+@size 1740
+@ts 1794222346
+include/hyprland/src/desktop/view/window/X11Backend.hpp
+@sha BfrNHpOiIkYkQyYwqoaBtVypYZtO6Gg/zlK27O48wtM=
+@size 3956
+@ts 1794222346
+include/hyprland/src/devices/
+include/hyprland/src/devices/IHID.hpp
+@sha E3Zk3k0Kfi8mYCN+tWEWsWEqZxvP8K9d7Wn9UH8rVVY=
+@size 929
+@ts 1794222346
+include/hyprland/src/devices/IKeyboard.hpp
+@sha VMtP1n3vt4NxDdNYob1NPgzQquL14Iz2FGv3NmjSG8Q=
+@size 4549
+@ts 1794222346
+include/hyprland/src/devices/IPointer.hpp
+@sha b/unlhHqQ5x9SwskV51KuQ9XHzZhHpp4NOslYneC8cM=
+@size 3753
+@ts 1794222346
+include/hyprland/src/devices/ITouch.hpp
+@sha G90tPjEaOJ6w+MnoW2mLKNVSVE4EuhlnJ9mzkIoMmZA=
+@size 1115
+@ts 1794222346
+include/hyprland/src/devices/Keyboard.hpp
+@sha 3t+abTVmSweusf5uyfuP8GSTuUzjsR53HkE+Hzel5xE=
+@size 514
+@ts 1794222346
+include/hyprland/src/devices/Mouse.hpp
+@sha xD/Xgbjzk5hIdRzXQ+clte1YJ7audHkp89+0TmAjbrM=
+@size 930
+@ts 1794222346
+include/hyprland/src/devices/Tablet.hpp
+@sha m7raYfAAHCUEDJUjBR9Kpde8iXA7D1alOqb/YhV8gMc=
+@size 6458
+@ts 1794222346
+include/hyprland/src/devices/TouchDevice.hpp
+@sha evtRn5jt5BnT2fCyt+1xVJFPVmqKuF3znRSjZM98PNo=
+@size 596
+@ts 1794222346
+include/hyprland/src/devices/VirtualKeyboard.hpp
+@sha zVpiU84gpltqhaE1lgdwMNFl9Fk91+zX18qcraWSWyg=
+@size 666
+@ts 1794222346
+include/hyprland/src/devices/VirtualPointer.hpp
+@sha M0qdQHl4Mdg6SKyen6MkOaw3d6KOxe0kWNEedEvtQ5A=
+@size 996
+@ts 1794222346
+include/hyprland/src/errorOverlay/
+include/hyprland/src/errorOverlay/Overlay.hpp
+@sha S98kO7xop+FYZ/LOR0Kar2LE/V94GL8reeguC0YQCGk=
+@size 2112
+@ts 1794222346
+include/hyprland/src/event/
+include/hyprland/src/event/EventBus.hpp
+@sha D+zE6SGkTLFOWv7ZzvynROAK+7lwfOuOM39TpVT6ESg=
+@size 8392
+@ts 1794222346
+include/hyprland/src/helpers/
+include/hyprland/src/helpers/AnimatedVariable.hpp
+@sha Xb5AojBaQsJ97RsDlfYwCx7ncm3btRO+br7d3sEQ/8M=
+@size 2094
+@ts 1794222346
+include/hyprland/src/helpers/AsyncDialogBox.hpp
+@sha 9p3lvOLGVG4cw9yL6QexlUlPoFOCTvqtTEE7FJGRnco=
+@size 2065
+@ts 1794222346
+include/hyprland/src/helpers/ByteOperations.hpp
+@sha BIW/qSLfYlxfZXVfZv0YB47Mecz1YW5rDTwrnMT/YPE=
+@size 1614
+@ts 1794222346
+include/hyprland/src/helpers/CMType.hpp
+@sha F020zDQjlotl7nymzvfy0vwDQa/v1qI0WxtRADDY7fg=
+@size 812
+@ts 1794222346
+include/hyprland/src/helpers/Color.hpp
+@sha InaozAaHmavAniaIkQYz43C/onH12jtCF9D/USWKqag=
+@size 2139
+@ts 1794222346
+include/hyprland/src/helpers/CursorShapes.hpp
+@sha xlraLxGMyb/CHfpmeawvFljRSQ5tMmkXHbs5JkYl6LA=
+@size 722
+@ts 1794222346
+include/hyprland/src/helpers/DeformableMesh.hpp
+@sha m9Z8gJFX8Up+RzgnjZ40hEWSqrksQw+XlwW6KnvTgxI=
+@size 1808
+@ts 1794222346
+include/hyprland/src/helpers/Drm.hpp
+@sha /P6ig5ubXqMflW9NSEot9ip8BdS+T/6IKUzFCQqtswA=
+@size 512
+@ts 1794222346
+include/hyprland/src/helpers/Format.hpp
+@sha oCaSEihkxGvWv1oqF6iDwozN+UQOsu69oSzpkm3PCAY=
+@size 695
+@ts 1794222346
+include/hyprland/src/helpers/MainLoopExecutor.hpp
+@sha vR3qTEImZMwe8pzRIgHp0E5yNXJlkFyVNRkQN/trN7o=
+@size 779
+@ts 1794222346
+include/hyprland/src/helpers/MiscFunctions.hpp
+@sha M0+dZu2MCc9L4j2mfrnvL1jH1b9vdCYbgHvYbrsuyXs=
+@size 2317
+@ts 1794222346
+include/hyprland/src/helpers/MotionBlur.hpp
+@sha rNmdoCPJc5Qru4kM7Otpa07/NxqAMYU30B742GzcLBQ=
+@size 741
+@ts 1794222346
+include/hyprland/src/helpers/SdDaemon.hpp
+@sha 2nyCgUhlj5UWqivyCtAqy76eYBNsrTCRXuxLLxdpLao=
+@size 121
+@ts 1794222346
+include/hyprland/src/helpers/Splashes.hpp
+@sha CNileu1GCI7lbkZoP3eE9LbmxUk0EoIT31h5pmLczjc=
+@size 4743
+@ts 1794222346
+include/hyprland/src/helpers/SystemInfo.hpp
+@sha 6Pd9jOXccaT/o99YR53YSvMKIXOW+PeOLsPf8tm70Wc=
+@size 251
+@ts 1794222346
+include/hyprland/src/helpers/TagKeeper.hpp
+@sha 6pVZspfOrnP1F6Bbt5szrmLaoKDeMtaGBOFbEq0mbpU=
+@size 427
+@ts 1794222346
+include/hyprland/src/helpers/TransferFunction.hpp
+@sha 2k40MlVFXySsOhzpRuFCMFQhWM2YSojoN0yhwrObqPs=
+@size 410
+@ts 1794222346
+include/hyprland/src/helpers/WLClasses.hpp
+@sha 9tlbjROiH0EqsgZHkwLwDaP/PpKqQA3KkY4fL6Rr37o=
+@size 642
+@ts 1794222346
+include/hyprland/src/helpers/cm/
+include/hyprland/src/helpers/cm/ColorManagement.hpp
+@sha lSrras+ymhDZhhrpSMXQGnCrinAJaP/Sy+7Kfr/9DZY=
+@size 21054
+@ts 1794222346
+include/hyprland/src/helpers/defer/
+include/hyprland/src/helpers/defer/Promise.hpp
+@sha 1r1oug6MAx6j9dS5ZSPH0VwIgGaBS72NrHhB6Ex9Crw=
+@size 2961
+@ts 1794222346
+include/hyprland/src/helpers/env/
+include/hyprland/src/helpers/env/Env.hpp
+@sha yfH1P9HJtZ9OPYxuWPykO1exfGph8U/deAmAmiw4YRY=
+@size 90
+@ts 1794222346
+include/hyprland/src/helpers/fs/
+include/hyprland/src/helpers/fs/FsUtils.hpp
+@sha ulx3wYi30IhmBUTLUbtWTC60VitKoptaOQ+IBWUxaoY=
+@size 432
+@ts 1794222346
+include/hyprland/src/helpers/math/
+include/hyprland/src/helpers/math/Direction.hpp
+@sha j9UYHgEjBhjo/ePdFZ2fhixRQD7Qh8IEnmM7nimZ+fE=
+@size 881
+@ts 1794222346
+include/hyprland/src/helpers/math/Expression.hpp
+@sha inFGGqhQxPLCPX0rs6X35jA2yJXGJR9wWAHXUvIf57Y=
+@size 882
+@ts 1794222346
+include/hyprland/src/helpers/math/Math.hpp
+@sha 8t0uMJXAV8Bw/DbtV2qycXDucte2YzVVRSDAnQLnUfI=
+@size 887
+@ts 1794222346
+include/hyprland/src/helpers/memory/
+include/hyprland/src/helpers/memory/Memory.hpp
+@sha vO1F6S9jZn4ASdBDi/S+pio68Q7oFY2h3A25E58UF6M=
+@size 419
+@ts 1794222346
+include/hyprland/src/helpers/signal/
+include/hyprland/src/helpers/signal/Signal.hpp
+@sha lnt537iuTXTmB2ulszOK6cQjPntcFx09vS5ZtY2WcMM=
+@size 106
+@ts 1794222346
+include/hyprland/src/helpers/string/
+include/hyprland/src/helpers/string/StringUtils.hpp
+@sha WrZ7jvgRHZvHgFt3FsX7IhmV4spuGHnA+ql7RktmdrQ=
+@size 2732
+@ts 1794222346
+include/hyprland/src/helpers/sync/
+include/hyprland/src/helpers/sync/SyncReleaser.hpp
+@sha 8r/z0GP5AzgaqnozS5SmGPti7bQVO/bsobskptkqWbA=
+@size 815
+@ts 1794222346
+include/hyprland/src/helpers/sync/SyncTimeline.hpp
+@sha xiL3PtTyIktNXx9kDTnzfnPi7uJfRGmVPj6WshRQIuk=
+@size 1537
+@ts 1794222346
+include/hyprland/src/helpers/time/
+include/hyprland/src/helpers/time/Time.hpp
+@sha tiNaqtu/OW0IDX3HFQuCBO9LFOpEzpN+ChTCsVzaDb8=
+@size 911
+@ts 1794222346
+include/hyprland/src/helpers/time/Timer.hpp
+@sha wiUsQQ9zyfhVz1kD1I//y8Hu25jLzI0jpqRpEVeF1zI=
+@size 324
+@ts 1794222346
+include/hyprland/src/helpers/varlist/
+include/hyprland/src/helpers/varlist/VarList.hpp
+@sha ef4gAKJMW7Que1hoQL7Y7TWMuALbBJ2MLXeNJAvhnoA=
+@size 148
+@ts 1794222346
+include/hyprland/src/hotkeys/
+include/hyprland/src/hotkeys/Hotkey.hpp
+@sha R1JyPck35j/ISPxMeu7Ogtd72eAh1OlfxVNpgSEawJw=
+@size 2548
+@ts 1794222346
+include/hyprland/src/hotkeys/Manager.hpp
+@sha K/BcOMu8LlIc0U4hSrEu0q9MPhoEGYuM7k0l3a/yeHg=
+@size 1359
+@ts 1794222346
+include/hyprland/src/i18n/
+include/hyprland/src/i18n/Engine.hpp
+@sha NHS6NMxQ/rIb+s0cqqF+xkXrkydGJR6TDn5OXO24zoI=
+@size 1890
+@ts 1794222346
+include/hyprland/src/includes.hpp
+@sha 0MQ5UBTORPgbN7BQFLW7+kUDpd1cUng5HbnnHI4am4c=
+@size 618
+@ts 1794222346
+include/hyprland/src/init/
+include/hyprland/src/init/initHelpers.hpp
+@sha yb/dM4GWAVUthGkwQsXWQxREYqezS6H25Q78hMWa3l0=
+@size 110
+@ts 1794222346
+include/hyprland/src/input/
+include/hyprland/src/input/Keys.hpp
+@sha PC8U/ysFGIxgVC6zLJt66mG99/9uKF/aCqXBJby2rHE=
+@size 570
+@ts 1794222346
+include/hyprland/src/ipc/
+include/hyprland/src/ipc/s1/
+include/hyprland/src/ipc/s1/Commands.hpp
+@sha neTU1LPVhReeLMz8vdRZrZNDXmBwjPnN/h/8jB1uBVE=
+@size 137
+@ts 1794222346
+include/hyprland/src/ipc/s1/Impl.hpp
+@sha MSz4BCm4wyGi84Jt9g5+aLBDPOIf147rWBidz0dWJjQ=
+@size 374
+@ts 1794222346
+include/hyprland/src/ipc/s1/S1.hpp
+@sha ZOL/A+0lhc3d2+9HXx+AcwRy9h/Qv5WS1+Un06TrxPk=
+@size 2420
+@ts 1794222346
+include/hyprland/src/ipc/s1/Unix.hpp
+@sha 51t3506Bc5Y3+eFUzRzJzhW7ewTxE2FF3bpSblQ8jt8=
+@size 2907
+@ts 1794222346
+include/hyprland/src/ipc/s2/
+include/hyprland/src/ipc/s2/Impl.hpp
+@sha kKjeH4MPL52a1erPxtNzOASRIQUXAHpzJB0Eu+D/1mc=
+@size 444
+@ts 1794222346
+include/hyprland/src/ipc/s2/S2.hpp
+@sha hJsZBwidE+0fdUNp3HA5fDewk4eSItorutB8N5vq5IM=
+@size 426
+@ts 1794222346
+include/hyprland/src/ipc/s2/Unix.hpp
+@sha QkPPBNPKsGD/XCgFrg925kK2hCRqVUZI5+EQiUVhHV8=
+@size 1365
+@ts 1794222346
+include/hyprland/src/keybinds/
+include/hyprland/src/keybinds/Bind.hpp
+@sha +DUH7IXyA1iX23YvCLU8oPumhMlTStg9neaJ08MbWsw=
+@size 4944
+@ts 1794222346
+include/hyprland/src/keybinds/InputState.hpp
+@sha b8SR2eVp27FYC1t+Rjp8UvL0+CtoehbZYA1XoR4q6/8=
+@size 3233
+@ts 1794222346
+include/hyprland/src/keybinds/Key.hpp
+@sha BAO9Oj/A6NVVNKUMm2eawvly5+6FsBzO0nGiyp85ulE=
+@size 2230
+@ts 1794222346
+include/hyprland/src/keybinds/Manager.hpp
+@sha DySmgEXtFjQ0YfhKKSDzgpre7s3hKRmp+TRN/TPytgc=
+@size 4263
+@ts 1794222346
+include/hyprland/src/keybinds/MatchResolver.hpp
+@sha +GxJbvwHgUIqoF/ozHGoROLomKXvbo+5PeujISj1sHA=
+@size 492
+@ts 1794222346
+include/hyprland/src/keybinds/Registry.hpp
+@sha 7fn6VdoRGIEfKkYmeaLtY4B4Ghvw9A9d59W4ipo2Tfo=
+@size 1051
+@ts 1794222346
+include/hyprland/src/keybinds/Resolver.hpp
+@sha 12hq+0S4SkSZqs9Pq9AG5bLQcwbZ0GhHwsB1hdt61bw=
+@size 640
+@ts 1794222346
+include/hyprland/src/layout/
+include/hyprland/src/layout/LayoutManager.hpp
+@sha qFQxqf/Y7O6xjkOji4ZjdZnxSJp7LlrRjp4oFZAiL3A=
+@size 4152
+@ts 1794222346
+include/hyprland/src/layout/algorithm/
+include/hyprland/src/layout/algorithm/Algorithm.hpp
+@sha 4M67LWeadyWeF0wtCWdkMYAON5ttyWO6us7Ur/NWFDg=
+@size 2697
+@ts 1794222346
+include/hyprland/src/layout/algorithm/FloatingAlgorithm.hpp
+@sha YE97k+yQgzHCZEv9+YKRNRkQnM/MZpQ8aaT94G1jnt8=
+@size 801
+@ts 1794222346
+include/hyprland/src/layout/algorithm/ModeAlgorithm.hpp
+@sha SQqbLZHNnDqr3RpApM0Og6ng8+y2tVa1pQtBHJv3ZV0=
+@size 2461
+@ts 1794222346
+include/hyprland/src/layout/algorithm/TiledAlgorithm.hpp
+@sha VOP90/4ELxmKHimottl/jhU6AqcfR0Uwpf/j3gAms5A=
+@size 774
+@ts 1794222346
+include/hyprland/src/layout/algorithm/floating/
+include/hyprland/src/layout/algorithm/floating/default/
+include/hyprland/src/layout/algorithm/floating/default/DefaultFloatingAlgorithm.hpp
+@sha gqih5tyKTuj2XJ/PwTwWqlJi7SCEZSVZ289kPR5HF8Q=
+@size 1331
+@ts 1794222346
+include/hyprland/src/layout/algorithm/tiled/
+include/hyprland/src/layout/algorithm/tiled/dwindle/
+include/hyprland/src/layout/algorithm/tiled/dwindle/DwindleAlgorithm.hpp
+@sha U307G8SPLj0S7OkdOpezUdjEdr+hHSCvPq6WEN/XOwU=
+@size 3527
+@ts 1794222346
+include/hyprland/src/layout/algorithm/tiled/master/
+include/hyprland/src/layout/algorithm/tiled/master/MasterAlgorithm.hpp
+@sha tiF4XUq/XmoCTihhCDPW39J0AQ8dz4Ivkvx3kHaQqbs=
+@size 3571
+@ts 1794222346
+include/hyprland/src/layout/algorithm/tiled/monocle/
+include/hyprland/src/layout/algorithm/tiled/monocle/MonocleAlgorithm.hpp
+@sha dWlJU08r8by/YlRIcg4gAzsR3pBupGy0dMMB6eWcq5k=
+@size 1999
+@ts 1794222346
+include/hyprland/src/layout/algorithm/tiled/scrolling/
+include/hyprland/src/layout/algorithm/tiled/scrolling/ScrollTapeController.hpp
+@sha glyxs4i3n1eerY5999Ym3+MnR8XMHTjMWMtWvHv230E=
+@size 4176
+@ts 1794222346
+include/hyprland/src/layout/algorithm/tiled/scrolling/ScrollingAlgorithm.hpp
+@sha 34fdtllXQ7hvxI6CKs7q7k9JsBSQsDrdIDrX0Oe5+fw=
+@size 7238
+@ts 1794222346
+include/hyprland/src/layout/algorithm/tiled/scrolling/ScrollingFullscreenHandler.hpp
+@sha 2RcJ7ViEKkhrKBtlqDcv/39jfBH4aZ5VJfR6zjDgFs4=
+@size 4517
+@ts 1794222346
+include/hyprland/src/layout/space/
+include/hyprland/src/layout/space/Space.hpp
+@sha PzzYw0lIopXLal5fjAnjm7tgT4XORnkQkk4arggV++A=
+@size 3135
+@ts 1794222346
+include/hyprland/src/layout/supplementary/
+include/hyprland/src/layout/supplementary/DragController.hpp
+@sha n+rAlIZdtGLnV+mQqfzsutxlWrKEiMQvPan0g7av6Fo=
+@size 2682
+@ts 1794222346
+include/hyprland/src/layout/supplementary/WorkspaceAlgoMatcher.hpp
+@sha PjjJ5VEwK5VE1Lc/tY4fSiOF+r2IR4k8IE4auLqfUXs=
+@size 1785
+@ts 1794222346
+include/hyprland/src/layout/target/
+include/hyprland/src/layout/target/Target.hpp
+@sha 7EocSkpfkn+bE2cdh4G0a72WFoYhsN8hJLrpqdm+zDY=
+@size 3922
+@ts 1794222346
+include/hyprland/src/layout/target/WindowGroupTarget.hpp
+@sha fpIfRl7/WFSXAPK4N3VtHfKh1t4+Imw6ekBxru566yo=
+@size 1761
+@ts 1794222346
+include/hyprland/src/layout/target/WindowTarget.hpp
+@sha /RWivHIhfqSeQ8h3MjpvWT/yQ01w706tK6qpRxLgmR8=
+@size 2535
+@ts 1794222346
+include/hyprland/src/macros/
+include/hyprland/src/macros.hpp
+@sha E5WWzZhNgwSOww1/8ypeiy9vrPw+FRL1Uo8wcfnh/NI=
+@size 10643
+@ts 1794222346
+include/hyprland/src/macros/Class.hpp
+@sha N/z0rtgrzvJ4Qa/EwnhcIMguPG6DlgV443TzBhs1GcQ=
+@size 964
+@ts 1794222346
+include/hyprland/src/macros/Enums.hpp
+@sha g15OL+jY+6+7YwhkCWlcVivQgCij1uz5zIBa4JVOzPc=
+@size 13114
+@ts 1794222346
+include/hyprland/src/managers/
+include/hyprland/src/managers/ANRManager.hpp
+@sha dDMoW1K7IyguiOieUFeCfroUwFu+BEjJXF0VkKiat+g=
+@size 1945
+@ts 1794222346
+include/hyprland/src/managers/DonationNagManager.hpp
+@sha C11AjyIUUrU1037XCNgiSGk3TbUVvCjjAp8IKHUSRwE=
+@size 480
+@ts 1794222346
+include/hyprland/src/managers/ProtocolManager.hpp
+@sha JAedPdo5tz7ADABZdZm5xHcJS9jCdU4j9haUSnnUVxE=
+@size 529
+@ts 1794222346
+include/hyprland/src/managers/SeatManager.hpp
+@sha uVxL6Y9tBBdGoBIkpJEHYtm7MRI+SW0Px1cA/IG+TKw=
+@size 7840
+@ts 1794222346
+include/hyprland/src/managers/SessionLockManager.hpp
+@sha RvnmRyom74OxMhkOsEEoRWbNT6rL+BPCdXR/E/yzkG4=
+@size 2495
+@ts 1794222346
+include/hyprland/src/managers/TokenManager.hpp
+@sha zehhUmUi7VtXI7zAqcm/XJJ8AhXIERYsbn65739neEU=
+@size 819
+@ts 1794222346
+include/hyprland/src/managers/VersionKeeperManager.hpp
+@sha enB5q4eeeofPxpypRKWjJA1oGEu6lC60WYs61okx1iI=
+@size 358
+@ts 1794222346
+include/hyprland/src/managers/WelcomeManager.hpp
+@sha 44nHrLEAL4D2ExG9AvURncdjuuiQyzfowTnaQzzTzEE=
+@size 273
+@ts 1794222346
+include/hyprland/src/managers/XCursorManager.hpp
+@sha K6OwcG+FggBy13VWGLN5FEVzFGEjiyRIYHi8P7PwHEY=
+@size 1574
+@ts 1794222346
+include/hyprland/src/managers/XWaylandManager.hpp
+@sha 7Sl00McBwm1RgC7v0smt5su2gRaMDPAfH8pwQkwrBPk=
+@size 610
+@ts 1794222346
+include/hyprland/src/managers/eventLoop/
+include/hyprland/src/managers/eventLoop/EventLoopManager.hpp
+@sha JzzaafnQMk95vkTSG7iE9cG4lrdTGYBPzRMaj/zneV0=
+@size 3476
+@ts 1794222346
+include/hyprland/src/managers/eventLoop/EventLoopTimer.hpp
+@sha y47FXPyRnJfyVKULcmmENVkDb+hLKFmNPIegiJ0SFjU=
+@size 948
+@ts 1794222346
+include/hyprland/src/managers/fullscreen/
+include/hyprland/src/managers/fullscreen/FullscreenController.hpp
+@sha kaAiDG2/gO3CohBsILFKpGfRNUgIE88D3t4Rdt1zaLM=
+@size 3812
+@ts 1794222346
+include/hyprland/src/managers/fullscreen/FullscreenTypes.hpp
+@sha uyOl1BtVe9+SZZWu/M/PhOD8el7j3ec3MVL94O0occ4=
+@size 971
+@ts 1794222346
+include/hyprland/src/managers/fullscreen/handler/
+include/hyprland/src/managers/fullscreen/handler/FullscreenHandler.hpp
+@sha dUzrUHowQcIoOIEcN4LUJjbgqiRyGVdMgmvWJTE4WAk=
+@size 3409
+@ts 1794222346
+include/hyprland/src/managers/input/
+include/hyprland/src/managers/input/Eis.hpp
+@sha kCrlzFc9IvjLDj1fLz9hXKV1yAeYLxf8nGQqbyeCz/U=
+@size 1535
+@ts 1794222346
+include/hyprland/src/managers/input/InputManager.hpp
+@sha kozGdos0hkqHTjZekW7g/6JRCWpjGd+bxyFMjikNFZs=
+@size 12653
+@ts 1794222346
+include/hyprland/src/managers/input/InputMethodPopup.hpp
+@sha +ilqnio0hN5ovK3cYam9dzYQa3/f9P/Cbp4ptc9WcdU=
+@size 1262
+@ts 1794222346
+include/hyprland/src/managers/input/InputMethodRelay.hpp
+@sha xQZ3NX5FaE83T6zdsmwLj/Y003HXZ3rUgvoq2DQPJKw=
+@size 1811
+@ts 1794222346
+include/hyprland/src/managers/input/PointerConstraintController.hpp
+@sha OsqkkXO1SF3hxIASfoddT+J5OTBdbXwhi2Cz/NHfgNI=
+@size 1840
+@ts 1794222346
+include/hyprland/src/managers/input/PointerConstraintState.hpp
+@sha JEgVb8L1OtsLq8QYlb/a9R0Qpd6cGdBY2Qwn+r1WlYs=
+@size 429
+@ts 1794222346
+include/hyprland/src/managers/input/TextInput.hpp
+@sha ehQXx9FDJdcsMf349pGTZrHZQt7vPRgApwryOTQ8buE=
+@size 1725
+@ts 1794222346
+include/hyprland/src/managers/input/UnifiedWorkspaceSwipeGesture.hpp
+@sha bTKYxg2u4f8lyNEDzVyXf/fPTb7mHwzdJiyCeEYHgFQ=
+@size 2581
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/
+include/hyprland/src/managers/input/trackpad/GestureTypes.hpp
+@sha h+9OM4r9G6jxby1KnAPfzO3vPaD1zbRGTaDD7JA/I8E=
+@size 444
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/TrackpadGestures.hpp
+@sha D2Gs71NAuHZNOn/cIKZZ5uCiQDKExHgSxoCBlYTPPQ4=
+@size 2285
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/
+include/hyprland/src/managers/input/trackpad/gestures/CloseGesture.hpp
+@sha d3bjg2aZbCQJhBIQmjC2P/UpAG7UkKDDc4AC1T3QQEo=
+@size 671
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/CursorZoomGesture.hpp
+@sha mGHozzxtJmMnMfFk2lpKAWVT1Pjqb3HWiFXMemgqaWI=
+@size 816
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/FloatGesture.hpp
+@sha 38dVnXm5EJ7TbyAkg9S81k0fCLTi2u8YL9RNVDOw4wc=
+@size 781
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/FullscreenGesture.hpp
+@sha LrIsWxWL+q3of+95z6kNUJUJIM1OdNfLtJnNcmlt7Vw=
+@size 1045
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/ITrackpadGesture.hpp
+@sha PonnSe7r7hBQkHgwQyIhlj5K2cLnt2zr94TvmT5EWJA=
+@size 1565
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/LuaFunctionGesture.hpp
+@sha ylUdBBsKUubdsSVWdyQIzedGIY4F+O64RLreKLn6KAs=
+@size 779
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/MoveGesture.hpp
+@sha 8knebM/VRu1sZRrcOtoSRVExLMHKiLmRjS5IjBaMJbw=
+@size 548
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/ResizeGesture.hpp
+@sha stRH9+BCOyyKyhxNc5jrjwEPGWBWt2511y4S6ugxvDg=
+@size 524
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/ScrollMoveGesture.hpp
+@sha e9FQjjcBL2RYpSqs7qGTnI+SdqKXmUA5IiT1ahGFXl8=
+@size 917
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/SpecialWorkspaceGesture.hpp
+@sha ga4ktrdye++gRAbkum19ux9JA65hz0y9DvjEyDc16ak=
+@size 1738
+@ts 1794222346
+include/hyprland/src/managers/input/trackpad/gestures/WorkspaceSwipeGesture.hpp
+@sha /N5YrFxd8INCQI8l23qslIfYiXOcoHW6RKIfFYk58nE=
+@size 592
+@ts 1794222346
+include/hyprland/src/managers/permissions/
+include/hyprland/src/managers/permissions/DynamicPermissionManager.hpp
+@sha fZ3aovoY6NDRrm/Sew1l8X7petnhxvPFCHRxtTWUmsA=
+@size 4717
+@ts 1794222346
+include/hyprland/src/managers/screenshare/
+include/hyprland/src/managers/screenshare/ScreenshareManager.hpp
+@sha 3MouKH1KApLYo7lTX20p9kxfhmxDr+kJFcATqiE/t30=
+@size 10902
+@ts 1794222346
+include/hyprland/src/managers/screenshare/WorkspaceCaptureSource.hpp
+@sha 0mTnCC1gVe0un7WfldjfHhV/+bdmXWyOucE2l/6xCAA=
+@size 1353
+@ts 1794222346
+include/hyprland/src/notification/
+include/hyprland/src/notification/Notification.hpp
+@sha s5VCagndFDM6L/UKuJT/2MeI2Id19TEbcZUnkLuQvgg=
+@size 2033
+@ts 1794222346
+include/hyprland/src/notification/NotificationOverlay.hpp
+@sha ykF+b8Nb6I8BnQ9MM9Q0KhtlXMDGMVzLGb5zAE1M5Gw=
+@size 1708
+@ts 1794222346
+include/hyprland/src/notification/SharedDefines.hpp
+@sha ofxKO9Btjp1JpWNsa9uXOGnX1nYvcXuNwGTdEmkT8IE=
+@size 1491
+@ts 1794222346
+include/hyprland/src/output/
+include/hyprland/src/output/DamageRing.hpp
+@sha ijTXVmBo4idO2dfjToysWYVHtVCMLoEViLryHVbizNw=
+@size 1791
+@ts 1794222346
+include/hyprland/src/output/IMonitorAddressable.hpp
+@sha RNw3T9TLq8sFa/GgqnQ4BGiryEe3OX7IsIq152zn4yc=
+@size 536
+@ts 1794222346
+include/hyprland/src/output/IMonitorArrangeable.hpp
+@sha 9e4UmD2XvwqyOuAuoP6Lq9v8ENpAGiMK1Cx4Wb6Q9Lk=
+@size 851
+@ts 1794222346
+include/hyprland/src/output/IMonitorGeometry.hpp
+@sha r/JYkZDESBei5Q44sgRQy7CCUqCvrxmcvDQSCV7itFw=
+@size 893
+@ts 1794222346
+include/hyprland/src/output/IMonitorIdentifiable.hpp
+@sha C4DFYGNZ5drQ3Sg1wE2iV/xkwsjpRx4qcq1iBvoCc4w=
+@size 286
+@ts 1794222346
+include/hyprland/src/output/IMonitorMutableGeometry.hpp
+@sha 52Fm3COquTWqh2Jq3Q1YJnhC8VOqIPubtUsryPwUUqM=
+@size 214
+@ts 1794222346
+include/hyprland/src/output/IMonitorQueryable.hpp
+@sha wm4hIueCgM+kZIPZ974FH0T7HM4LRwF0ilmj7pqi0zY=
+@size 501
+@ts 1794222346
+include/hyprland/src/output/Monitor.hpp
+@sha 3P/J3yZsEUbdY6FxNDIWErF25/O0Rhn3Aa4AJmpIJdk=
+@size 19078
+@ts 1794222346
+include/hyprland/src/output/MonitorFrameScheduler.hpp
+@sha mb1E8rQU3+Xj0ExdpUO6fb7z2lSJbO0fFEcfiIItSsQ=
+@size 1265
+@ts 1794222346
+include/hyprland/src/output/MonitorResources.hpp
+@sha MplZPdunkk112XCNEE2PbkWMlCw5Fgoir4PlRXI1CFI=
+@size 3243
+@ts 1794222346
+include/hyprland/src/output/MonitorTypes.hpp
+@sha CcNlChs5UOS7aMiqCR9IAduBmvKP81U7dgSL9utx6d8=
+@size 448
+@ts 1794222346
+include/hyprland/src/output/MonitorZoomController.hpp
+@sha tLf+M51+jD33CL9L97QIgni/d/efpfZfmIjaUG7WZds=
+@size 1027
+@ts 1794222346
+include/hyprland/src/output/OutputCommitCoordinator.hpp
+@sha AqLdsnqS9EqW6cciLgX9Hyg1Stpg4QxZ5jyYaxMkqio=
+@size 3016
+@ts 1794222346
+include/hyprland/src/output/WorkBufferPool.hpp
+@sha kG6ZbsNaXrV/9aq04z9XVjXZVx/KvjH8t5MknBYYxYI=
+@size 2015
+@ts 1794222346
+include/hyprland/src/pch/
+include/hyprland/src/pch/pch.hpp
+@sha XVhRcpwlDWBoiFifY2TMR8WeU8y9tInRNrdo5kE1hws=
+@size 465
+@ts 1794222346
+include/hyprland/src/plugins/
+include/hyprland/src/plugins/HookSystem.hpp
+@sha nqP9IUWs0dlT15FgBKWSpu5hUe69t2NROwFtOgL7oo0=
+@size 2253
+@ts 1794222346
+include/hyprland/src/plugins/PluginAPI.hpp
+@sha RB0k5Lp1AEmARszmzKGnBQW8TwIIj84eTne52qOmfwQ=
+@size 13082
+@ts 1794222346
+include/hyprland/src/plugins/PluginSystem.hpp
+@sha NVug9AvHaSS0IV+OKUi9ukmaHXzKl2Qpk1qpyHHw0/E=
+@size 2296
+@ts 1794222346
+include/hyprland/src/pointer/
+include/hyprland/src/pointer/PointerController.hpp
+@sha Jg+hwXLQ9GnUINwbflMRwN/sB3f6amzwivaeqFT9u1U=
+@size 284
+@ts 1794222346
+include/hyprland/src/pointer/PointerManager.hpp
+@sha zR05ME9TveX46awYzl1EaeJKZm9azPKNbdrStTZ3FDk=
+@size 9223
+@ts 1794222346
+include/hyprland/src/pointer/PointerTransformer.hpp
+@sha +kNaETadd4Lim3DIdrDP3OAi2zTDqnDqNwQB4L6S/kg=
+@size 583
+@ts 1794222346
+include/hyprland/src/pointer/cursor/
+include/hyprland/src/pointer/cursor/CursorManager.hpp
+@sha vSXugVtMJV51w7/KNAnCFlNVkA0wG1AmxNXqwPQMD1E=
+@size 4107
+@ts 1794222346
+include/hyprland/src/pointer/cursor/CursorShape.hpp
+@sha yAJInm3zsojBxD3s57NuBDN3yJIlTXRbNH94bR8fY7E=
+@size 1186
+@ts 1794222346
+include/hyprland/src/pointer/cursor/CursorShapeOverrideController.hpp
+@sha 6/fPzbFtlHYswOC+7CGh9Zof9cZDzuzUFGQhIATTHm4=
+@size 1601
+@ts 1794222346
+include/hyprland/src/protocols/
+include/hyprland/src/protocols/AlphaModifier.hpp
+@sha YyvhOKvIXQp+nCOlZobNW22E9JA+SrPIeHd5yxx/Nss=
+@size 1596
+@ts 1794222346
+include/hyprland/src/protocols/BackgroundEffect.hpp
+@sha kFNDRvti7J3vt8lkc15GoCe1lphDfJhY7luUQI64UWI=
+@size 1895
+@ts 1794222346
+include/hyprland/src/protocols/CTMControl.hpp
+@sha AIQ0M3NDTUqn+1tfc3M5e5JbGq8Z4H/fDS7SzpmSSsA=
+@size 1500
+@ts 1794222346
+include/hyprland/src/protocols/ColorManagement.hpp
+@sha LKyJnyYaxcTlAKOYevaMbVPHRNmfL8jE4uV9UglsUcw=
+@size 8482
+@ts 1794222346
+include/hyprland/src/protocols/CommitTiming.hpp
+@sha BkNLN7Sdzv+p/6PnycPEf48/6YpWUfW/pJdcKXyAnGI=
+@size 1965
+@ts 1794222346
+include/hyprland/src/protocols/ContentType.hpp
+@sha SI/KspqRJyA+4xAWPnjSAO3yF+FxmGSQvQeDEKEkMhQ=
+@size 1580
+@ts 1794222346
+include/hyprland/src/protocols/CursorShape.hpp
+@sha g6m+YfhfMNqko/Q4jFVsJSzpjRU0ViDa21jtsqekJMU=
+@size 1337
+@ts 1794222346
+include/hyprland/src/protocols/DRMLease.hpp
+@sha NbcEs72v0uZ6lBhNhCnH8FUr3X0KTuT1eob/WS38Q8Q=
+@size 4347
+@ts 1794222346
+include/hyprland/src/protocols/DRMSyncobj.hpp
+@sha /haiWU70F+phLQIKFzGL2yiNCAw1N8tsTDUrcXRmFPI=
+@size 3478
+@ts 1794222346
+include/hyprland/src/protocols/DataDeviceWlr.hpp
+@sha hlcAHJ/gTeWU7MJmAV2lp1hCcuZfCvCgloCpLea32SA=
+@size 3666
+@ts 1794222346
+include/hyprland/src/protocols/ExtDataDevice.hpp
+@sha xOBUIRCItsJZZSJTY8OrZZEoV+R2skGjAi96ACz7kgI=
+@size 3654
+@ts 1794222346
+include/hyprland/src/protocols/ExtWorkspace.hpp
+@sha OB5PGXv6DgoyFTVwQVuSQU4I2Oro+h01f1DvifIQC2M=
+@size 4438
+@ts 1794222346
+include/hyprland/src/protocols/Fifo.hpp
+@sha /lYPhpB5lNkpX7kZXO1aDi/mquNRD0uBxbMyxbMqESo=
+@size 1467
+@ts 1794222346
+include/hyprland/src/protocols/FocusGrab.hpp
+@sha 3ORyUYU/jZXu7A6zV2Ze/c7M1SsRHmM8VkEuXFUQNCE=
+@size 2607
+@ts 1794222346
+include/hyprland/src/protocols/ForeignToplevel.hpp
+@sha r7YD/HZ1DbKp/q0rUf87SrlC+KGjQmG+5HGU7FXzxK0=
+@size 1921
+@ts 1794222346
+include/hyprland/src/protocols/ForeignToplevelWlr.hpp
+@sha hI2h6IqXMf0iGezTw9fAxuqZxk4c6mGSrN/4YbjF29A=
+@size 2362
+@ts 1794222346
+include/hyprland/src/protocols/FractionalScale.hpp
+@sha 5DQQElJT7mwJIJGqrVIBtbmhLjRxqfyf62GLHRjlavU=
+@size 2053
+@ts 1794222346
+include/hyprland/src/protocols/GammaControl.hpp
+@sha ja8Et0I7AmYtbaw9n9Ou90ACO2DYKn7TDi0ruezsZTU=
+@size 1566
+@ts 1794222346
+include/hyprland/src/protocols/GlobalShortcuts.hpp
+@sha E/JSEFYK4tyBpxirTj539R+JJHXj+laiM+Sy3XIuGrc=
+@size 1308
+@ts 1794222346
+include/hyprland/src/protocols/Hotkey.hpp
+@sha mAMPuJJsFAkL3Wj+DSZ9bIjifeWCflBkcfOODeVcvMw=
+@size 1825
+@ts 1794222346
+include/hyprland/src/protocols/HyprlandSurface.hpp
+@sha bYQPzhVYVWYkX97FFHUH4VzYc1AEkDdtZxjJPzs6Dq0=
+@size 1903
+@ts 1794222346
+include/hyprland/src/protocols/IdleInhibit.hpp
+@sha U/+7f9VB8JjDYkZ3Sqb4jxcyqVVMzztv12DLx+gz358=
+@size 1771
+@ts 1794222346
+include/hyprland/src/protocols/IdleNotify.hpp
+@sha U9lOxfbkBBi3kddi9DkumDFu3BuPLX4ZbI/TM54RjRg=
+@size 1722
+@ts 1794222346
+include/hyprland/src/protocols/ImageCaptureSource.hpp
+@sha dDR+VYbsC627wJn9Pe4d95TADYOZSzQSzdlnNIOtDQQ=
+@size 3437
+@ts 1794222346
+include/hyprland/src/protocols/ImageCopyCapture.hpp
+@sha 1+paZr21vK2VVbdBdyjqy+qo29lTHh79gX990ZkYJhY=
+@size 4241
+@ts 1794222346
+include/hyprland/src/protocols/InputCapture.hpp
+@sha MdoxsC1OMpQ8mvAmQMBim+oUmZsFQPqHShmvxqyXk6U=
+@size 4088
+@ts 1794222346
+include/hyprland/src/protocols/InputMethodV2.hpp
+@sha gHP8YCMftoZPEDm/6VEL+mFbGrs0RVYJjmMkFF3CboU=
+@size 4925
+@ts 1794222346
+include/hyprland/src/protocols/LayerShell.hpp
+@sha LlKOUhqTTpCM0UwPEu39jt+R6vQKcqsXTmke+CTfN48=
+@size 3718
+@ts 1794222346
+include/hyprland/src/protocols/LinuxDMABUF.hpp
+@sha q6SnER7R6LiMosoYwts9Ul+vhGQiyNNbRS9ww/wYqTg=
+@size 4830
+@ts 1794222346
+include/hyprland/src/protocols/LockNotify.hpp
+@sha Xp5bxVbiaDKKz7WoaXtwIV/o3V8qmQVc/vXF2JsnbrM=
+@size 1298
+@ts 1794222346
+include/hyprland/src/protocols/MesaDRM.hpp
+@sha HnM6J7nW6Sxyvb175TXSBJ6xsdzLvSY7sC0WlsXVUI0=
+@size 1404
+@ts 1794222346
+include/hyprland/src/protocols/OutputManagement.hpp
+@sha WdjgTwyNc3ZvzXVyPZtXObwPZeBJZm4rVc3opn4gSoE=
+@size 5789
+@ts 1794222346
+include/hyprland/src/protocols/OutputPower.hpp
+@sha hayEpg81HqSXW1jHVkGp1/yZGO1rgcxHQ2zQW+7dohQ=
+@size 1369
+@ts 1794222346
+include/hyprland/src/protocols/PointerConstraints.hpp
+@sha 5aXk9rJ/3A5r4MLM8f0ZR0lUPw4HYBo8ihD0mFvRvhA=
+@size 2918
+@ts 1794222346
+include/hyprland/src/protocols/PointerGestures.hpp
+@sha cJYYw7933unv+kwF4KoQiKE8MXOokYi8f5lO5PIXPUM=
+@size 2563
+@ts 1794222346
+include/hyprland/src/protocols/PointerWarp.hpp
+@sha 6jCJ0n/uJeJq6NO43uxCAC3zOXFY0Galpw4mFWE5Edo=
+@size 521
+@ts 1794222346
+include/hyprland/src/protocols/PresentationTime.hpp
+@sha WkbIBrsUV+HMiEb8ZwmY/NgSoz+pOiLxGUkCC14jj20=
+@size 3051
+@ts 1794222346
+include/hyprland/src/protocols/PrimarySelection.hpp
+@sha LeRfby9GRJZrqw6kBXhhJU1UmZ5OeNTQUd1gqT+UA20=
+@size 3922
+@ts 1794222346
+include/hyprland/src/protocols/RelativePointer.hpp
+@sha r1h/c4Po1/s0c15C27SwZ9Xm2YiaWmdLUQSrqyEEsaE=
+@size 1508
+@ts 1794222346
+include/hyprland/src/protocols/Screencopy.hpp
+@sha ljqRTHtXwS3b3HMNjMUsadxMYMzjLlcRn3q+dznAjbk=
+@size 2180
+@ts 1794222346
+include/hyprland/src/protocols/SecurityContext.hpp
+@sha ADGHxC8ys9rjWSrCkvZOdzW38hBb5q+Zriw3XXOJwbc=
+@size 2824
+@ts 1794222346
+include/hyprland/src/protocols/ServerDecorationKDE.hpp
+@sha pdClKgi4981q+QQysjTEK19xvd5LRwa60+ClpCJ0vXA=
+@size 1606
+@ts 1794222346
+include/hyprland/src/protocols/SessionLock.hpp
+@sha 8u+D9J+m5t46KzcX+ECc03vyWWcVO7qADe42FJEYJdg=
+@size 2876
+@ts 1794222346
+include/hyprland/src/protocols/ShortcutsInhibit.hpp
+@sha SpZc2boFZs8VLv25HWLwk8FV66B2Oh8KdVzDiVSvwCk=
+@size 1402
+@ts 1794222346
+include/hyprland/src/protocols/SinglePixel.hpp
+@sha UVSTFWFkHi0DgxkGRJzryDDn0ldLhM728HrmstWVohk=
+@size 2148
+@ts 1794222346
+include/hyprland/src/protocols/Tablet.hpp
+@sha oHIihuiTG8KCX85GuTEtYiPdxMe3wuTkPS2xbQ+7z/A=
+@size 7486
+@ts 1794222346
+include/hyprland/src/protocols/TearingControl.hpp
+@sha 887LJTUCF4ljbd73IRQ53mdkdMuuKna/XSNafUiml6g=
+@size 1654
+@ts 1794222346
+include/hyprland/src/protocols/TextInputV1.hpp
+@sha UB5Z2PRPb3TvDywoGHqUv4yko9GLI8quAUdMlGY2fBM=
+@size 2344
+@ts 1794222346
+include/hyprland/src/protocols/TextInputV3.hpp
+@sha e85J1RGPS2VOL1AcPri0iWVlu14tdzWE4jYN0ldv2N4=
+@size 2708
+@ts 1794222346
+include/hyprland/src/protocols/ToplevelExport.hpp
+@sha 3r3JijgTWDv8u/gZtgbAEfDlATerefL6GfkJFURxaxQ=
+@size 2259
+@ts 1794222346
+include/hyprland/src/protocols/ToplevelMapping.hpp
+@sha 36//Na7xEa9swYvxiaJjicPDk3e4BpOAz5FLnJD2QWs=
+@size 1346
+@ts 1794222346
+include/hyprland/src/protocols/Viewporter.hpp
+@sha SkoDaNsyn+esOshvzsJyLEhtN3xvrgWR18OjEUs5N64=
+@size 1312
+@ts 1794222346
+include/hyprland/src/protocols/VirtualKeyboard.hpp
+@sha WKDoGYUwHxqJ3w4b6EItd+F+uHvPsGNlBw0gApZxvAk=
+@size 1828
+@ts 1794222346
+include/hyprland/src/protocols/VirtualPointer.hpp
+@sha 3eZwTp+ZV4olfF+FtgR998w+OT9i17VVTGzUHoAq2KQ=
+@size 2493
+@ts 1794222346
+include/hyprland/src/protocols/WaylandProtocol.hpp
+@sha DGhW6gntHTc0J17fs/FL3pyRxgtbruVF7E9Ve9FwseQ=
+@size 1391
+@ts 1794222346
+include/hyprland/src/protocols/XDGActivation.hpp
+@sha aJ0gEbewSoPm6Ph8bT1V4CfLeORjiXO+qrG+SlLG/Dg=
+@size 1812
+@ts 1794222346
+include/hyprland/src/protocols/XDGBell.hpp
+@sha atI5w7kYdcqAdpgBssojFEby3pQOdLudUbG2BwG9Yl0=
+@size 803
+@ts 1794222346
+include/hyprland/src/protocols/XDGDecoration.hpp
+@sha TxtN15uP5e7udRPxO/9+SmUdX/EbhpwwJG61nWE3ZOY=
+@size 1495
+@ts 1794222346
+include/hyprland/src/protocols/XDGDialog.hpp
+@sha 6jmMsWRpw4P8z2Fho6+h0MddfOAu1rzWJn6HK479zQ4=
+@size 1348
+@ts 1794222346
+include/hyprland/src/protocols/XDGForeignV2.hpp
+@sha mBwsvkVAWLD08ZKfzWvK4zoyaUiAjtiZNO0i5xM10j8=
+@size 3198
+@ts 1794222346
+include/hyprland/src/protocols/XDGOutput.hpp
+@sha SFCHE4fC1qZF0gl+Xi1lktdy6469l3/X+e7Acx+5T/c=
+@size 1313
+@ts 1794222346
+include/hyprland/src/protocols/XDGShell.hpp
+@sha nvcCgG4g0FL6KpvUhDg3cLXR9XVvaYXjK6F1d6s3zwY=
+@size 9158
+@ts 1794222346
+include/hyprland/src/protocols/XDGTag.hpp
+@sha BpUhaDTVGPL8XAd2trKJObZcY+PUyNWqcSX5dPY87zw=
+@size 856
+@ts 1794222346
+include/hyprland/src/protocols/XWaylandShell.hpp
+@sha sb33EGpVvdlTpsF8kqo8d+IPs5C3BdzzWWOxa2jXKDk=
+@size 1686
+@ts 1794222346
+include/hyprland/src/protocols/XXHotkey.hpp
+@sha +3HnJpxIQD8Zc8v4ckxjReKcP/fR7DxyKFzh3126w40=
+@size 2217
+@ts 1794222346
+include/hyprland/src/protocols/core/
+include/hyprland/src/protocols/core/Compositor.hpp
+@sha WD+UmluJny8iD6E6pascOt+OfBPS84nRh5egbw2GRCQ=
+@size 7805
+@ts 1794222346
+include/hyprland/src/protocols/core/DataDevice.hpp
+@sha SwRl9aR9/P6UiAnmyofD2reOCuEjrIIsqOafpdzWE78=
+@size 7340
+@ts 1794222346
+include/hyprland/src/protocols/core/Output.hpp
+@sha HPTiHGOIzPB9xmVwxrhNexFB/mpe12Zi7b7CfyYHHoE=
+@size 2531
+@ts 1794222346
+include/hyprland/src/protocols/core/Seat.hpp
+@sha EzkSblO02po4pO01YQi1qe7vEm8rbUQnBSp/nMpQHhU=
+@size 6371
+@ts 1794222346
+include/hyprland/src/protocols/core/Shm.hpp
+@sha +xLS22HJpKeYa5zujvVoETfEd7jj1HxuuMRNI7Z5KHw=
+@size 3024
+@ts 1794222346
+include/hyprland/src/protocols/core/Subcompositor.hpp
+@sha sOv6ZO4W+Zj8wD4AaDYGh7ecKSZvpNTDed/jwc6NaDE=
+@size 2325
+@ts 1794222346
+include/hyprland/src/protocols/types/
+include/hyprland/src/protocols/types/Buffer.hpp
+@sha 0zJcYUA7bDSAa5ao56sz970Ilq2zbEQLlX6Y4H7SNF0=
+@size 2665
+@ts 1794222346
+include/hyprland/src/protocols/types/ContentType.hpp
+@sha dguqotGFWbw3ffX9xaa8i+K9TdXrcOzl9ylcDDMhbbM=
+@size 464
+@ts 1794222346
+include/hyprland/src/protocols/types/DMABuffer.hpp
+@sha RYuhzxnt0Zuhppedz/GqAkyZkK8Be/i8tY5W3tYj8cU=
+@size 1330
+@ts 1794222346
+include/hyprland/src/protocols/types/DataDevice.hpp
+@sha xQe5tCrMdI+l+5kbX2hGjB0wewieh3XXMbJ/c+8txRw=
+@size 3531
+@ts 1794222346
+include/hyprland/src/protocols/types/SurfaceRole.hpp
+@sha eYFlmGBEuQWlorf9eoG96n12+nWVdCy2VzYVZrOCP+Y=
+@size 336
+@ts 1794222346
+include/hyprland/src/protocols/types/SurfaceState.hpp
+@sha 81zsCiidhafiP/JdoHlS5BB/+NBWYahkd15Jre5By7A=
+@size 4855
+@ts 1794222346
+include/hyprland/src/protocols/types/SurfaceStateQueue.hpp
+@sha KKuQ0oNr0N7uNejgG2EzYrMmwgOludYNIvL2Vn0dtYM=
+@size 973
+@ts 1794222346
+include/hyprland/src/protocols/types/WLBuffer.hpp
+@sha /JQ2Rf7esN4vkvFXPE9Qp316tAArF7FMBlYPGNknKUc=
+@size 709
+@ts 1794222346
+include/hyprland/src/render/
+include/hyprland/src/render/AsyncResourceGatherer.hpp
+@sha xPhMeMShdexwJcyR5CqTtuOToep+uOBbqQBMv/OlIXU=
+@size 249
+@ts 1794222346
+include/hyprland/src/render/Context.hpp
+@sha AecxZzHoWWabRLPmyGDEEVqEoGOQ6fLd9Al3/hN4Pbc=
+@size 3487
+@ts 1794222346
+include/hyprland/src/render/ElementRenderer.hpp
+@sha 054ddmSWwq830MnwiGTZtJ9YvI9t7du//FX8+ryETpc=
+@size 3133
+@ts 1794222346
+include/hyprland/src/render/Framebuffer.hpp
+@sha WWrkl2QNnG17HnhQ2ajHqbhNdmIqu5G5JvIthNVIJik=
+@size 2178
+@ts 1794222346
+include/hyprland/src/render/GLRenderer.hpp
+@sha GfVLXcj1XqxuOjMYY+4jVjQcok+w+2NrEJiGA+BRkr0=
+@size 4899
+@ts 1794222346
+include/hyprland/src/render/OpenGL.hpp
+@sha e6IFSUlAtmNVLJF6mL/KXD7dx1W5XgubYDleZ2Qqvvs=
+@size 18440
+@ts 1794222346
+include/hyprland/src/render/Renderbuffer.hpp
+@sha NYRzl4sYGetW4alZZM1EkeccyLeWDbD5sEcnAp3pIbQ=
+@size 753
+@ts 1794222346
+include/hyprland/src/render/Renderer.hpp
+@sha 1dPrEeOcwkcTawHlnlTcPyClFsY9dgusJ1RP9Ew7Z8Q=
+@size 25067
+@ts 1794222346
+include/hyprland/src/render/SceneResources.hpp
+@sha sCruIb209Tw6znFokcGmgqm7L2PyPxVPSV/B66pYIvY=
+@size 2681
+@ts 1794222346
+include/hyprland/src/render/Shader.hpp
+@sha zCHwbJ1AQK/Kgh9PTmRilFXkFYRqZu+3blD0kQNaggg=
+@size 6968
+@ts 1794222346
+include/hyprland/src/render/ShaderLoader.hpp
+@sha 67PHFhc8dYEd3qGit9deZVU5j0Dp514EJr/z1nmQzgs=
+@size 5098
+@ts 1794222346
+include/hyprland/src/render/SurfaceBufferUse.hpp
+@sha 4KQYTH4JNgt7b5mqWSH2u3FRox86u1i6c0O+ECSnHI8=
+@size 710
+@ts 1794222346
+include/hyprland/src/render/SyncFDManager.hpp
+@sha P+lxQMq5cZTldwHnvdPSxkf7TCrJyhIKKO2L5EwgI3E=
+@size 479
+@ts 1794222346
+include/hyprland/src/render/Texture.hpp
+@sha GdYFiUN3MNcd7CBQ95u/aaTfSJD9GUWuzrplTSdGc54=
+@size 2357
+@ts 1794222346
+include/hyprland/src/render/WindowRenderPresentation.hpp
+@sha YXvpeJSgicpMC/xoj+i0rtDkPaKvz7EjwyUrx/SAZb8=
+@size 1974
+@ts 1794222346
+include/hyprland/src/render/blur/
+include/hyprland/src/render/blur/Provider.hpp
+@sha uVVLcqQMp4ZVarHEmFYVoQT5kNSUii5ZWJAAfo+GApc=
+@size 1772
+@ts 1794222346
+include/hyprland/src/render/decorations/
+include/hyprland/src/render/decorations/AnimatedDecorationGradient.hpp
+@sha fpO55H2IARau20FrgQ3/5aGpI+x3iSfpoaskh3nekIQ=
+@size 1250
+@ts 1794222346
+include/hyprland/src/render/decorations/CHyprBorderDecoration.hpp
+@sha iH/6xRirxWfp9DljYWgN4Wc148EDv/Sfkr1A82+U0m8=
+@size 2054
+@ts 1794222346
+include/hyprland/src/render/decorations/CHyprDropShadowDecoration.hpp
+@sha OGFK0ysRSJ7RPePozEoZwucXjBTQUTY/mMGhH84u6G4=
+@size 2849
+@ts 1794222346
+include/hyprland/src/render/decorations/CHyprGroupBarDecoration.hpp
+@sha 4fkhb8UT8cAMeuQ34AH0WIe2yQIK0NsZk3vP4mI4zjI=
+@size 2847
+@ts 1794222346
+include/hyprland/src/render/decorations/CHyprInnerGlowDecoration.hpp
+@sha Nbfme1QBf8UKRxkXuYSBqgf2TkFVcVRBJPeqrg0jDXA=
+@size 2101
+@ts 1794222346
+include/hyprland/src/render/decorations/DecorationPositioner.hpp
+@sha VN7OHzbo36bkbM0GZIM14ACQ+0v6QkWwwsO4rhKp4m8=
+@size 4114
+@ts 1794222346
+include/hyprland/src/render/decorations/IHyprWindowDecoration.hpp
+@sha oUqVZU/uPamzYXJXDMXYuAqkZookCYK/Hejt270tv+w=
+@size 2817
+@ts 1794222346
+include/hyprland/src/render/gl/
+include/hyprland/src/render/gl/GLElementRenderer.hpp
+@sha xi6aKHa14tBZ7+L6ZLgm/qROwss/NA7WctSVk+cgyEs=
+@size 1208
+@ts 1794222346
+include/hyprland/src/render/gl/GLFramebuffer.hpp
+@sha EjwtH33vemOSO3CL3Lf3fDwIfjL5ReTLCeZpHrDOMQ4=
+@size 1060
+@ts 1794222346
+include/hyprland/src/render/gl/GLRenderbuffer.hpp
+@sha v51BPzK9ghYRUJ23mSnkvQYDaqBxZcvcT7I1M/WHle4=
+@size 469
+@ts 1794222346
+include/hyprland/src/render/gl/GLTexture.hpp
+@sha vu6YjEcxJq2povRRmrXK/Fvr3i7E4olCfzlfPArKqYQ=
+@size 1937
+@ts 1794222346
+include/hyprland/src/render/gl/blur/
+include/hyprland/src/render/gl/blur/Acrylic.hpp
+@sha ol3fgK3yjo8q4f42+xTojKsxq+4b2sydYrLk7EGXHiQ=
+@size 727
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Aurora.hpp
+@sha AzfJsYzTSNWpVj9HE8H5QgjGsND1PmhOH17nF+tgAHw=
+@size 857
+@ts 1794222346
+include/hyprland/src/render/gl/blur/BlurAnimationClock.hpp
+@sha pL7zILOmAEkT1MJOhtA6a6EUIjachC2XVWAZvuskiOE=
+@size 558
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Drops.hpp
+@sha wGvb12tSlXiKIAQpoNpjlXBv70UbyTtSYq8wgqz0Z34=
+@size 854
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Factory.hpp
+@sha vM6MOtDA0QLjAwgr6KZayGAqaf3wTRmJ+2Ce/Jxf1Bk=
+@size 259
+@ts 1794222346
+include/hyprland/src/render/gl/blur/FluidJar.hpp
+@sha zy+CwjH41poEcyx0bhpuSKkdcREt1OlPzT86VqIWpHY=
+@size 7073
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Glass.hpp
+@sha 9u4ii1CYxXYCYoJaeCCAMydDRPAIOJY9eRw9iSjH9VE=
+@size 1139
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Haze.hpp
+@sha vxbQvOxmuAqSu65gqXNoDZfMESeK330y+rUYL9xcWp8=
+@size 655
+@ts 1794222346
+include/hyprland/src/render/gl/blur/HeatShimmer.hpp
+@sha AVy/MGfKt+CqDvCFCrnOsmVaDKBhCutVwMT4zuWVZN4=
+@size 877
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Kawase.hpp
+@sha XX3OBW7yc/kn5F3emYWUVivPIpuELLLIKe2w0tsQcIs=
+@size 1019
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Material.hpp
+@sha KaIvEncK7TUQ3IiOb0HFbBlXXcWYgNduR235L4UxuoM=
+@size 1834
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Prism.hpp
+@sha cKlNvUvInCBO34Hmb3JBMpgwPOFgRzcKQAT0CTg45xE=
+@size 324
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Provider.hpp
+@sha iFZOccsGILkTdZuGH28r2OrR4+YkTOaDNLb7C5zR4cQ=
+@size 573
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Ripple.hpp
+@sha nZedTwHfjgdyiqMDDBCR2/M5g16KlOagrcrMj3nnMR4=
+@size 2053
+@ts 1794222346
+include/hyprland/src/render/gl/blur/Water.hpp
+@sha mvH5uZCUyM56/hynz7bqaq6fzCRlW2Pruls8iavMbJg=
+@size 3606
+@ts 1794222346
+include/hyprland/src/render/pass/
+include/hyprland/src/render/pass/BackdropScopePassElement.hpp
+@sha DUOCfQn7WC2+SJ7CM5bbsnJMuqTn25EOqSlIE9GByFk=
+@size 1319
+@ts 1794222346
+include/hyprland/src/render/pass/BorderPassElement.hpp
+@sha 5xcqfPTdnYYwl9ztlFLwh5Qj8582ZqbmP+8AAx8pkL8=
+@size 988
+@ts 1794222346
+include/hyprland/src/render/pass/ClearPassElement.hpp
+@sha nu/EWaZyzV0KAMeQU+MM00jdDZXcdaYaBCjhOcwg0lg=
+@size 742
+@ts 1794222346
+include/hyprland/src/render/pass/FramebufferElement.hpp
+@sha LG6BMm/hfX7aPQQ+6ARHXsLyObkHgWtXI7Vl5C6eM/4=
+@size 738
+@ts 1794222346
+include/hyprland/src/render/pass/InnerGlowPassElement.hpp
+@sha 75G698T5taA1QySrfKaPlQmYz3zmLEYJR+BGyB7BJVk=
+@size 808
+@ts 1794222346
+include/hyprland/src/render/pass/Pass.hpp
+@sha WTXfOsbhmYExRaSeDwqm04n4od8bPRjfEMKfw7V8ez4=
+@size 1374
+@ts 1794222346
+include/hyprland/src/render/pass/PassElement.hpp
+@sha Y+Uo3QemOeP82rrFWywhTuORGcVCe8Q31YiezAZbius=
+@size 1618
+@ts 1794222346
+include/hyprland/src/render/pass/PreBlurElement.hpp
+@sha iDNhxyfo8S5nbjDZIvLH3W6zEEUfPWuK5s6Z1+Ik5wM=
+@size 677
+@ts 1794222346
+include/hyprland/src/render/pass/RectPassElement.hpp
+@sha xCI5W+s1qQ93yvyt7xUbCzrRTZHqZ/OPnzU9NfjXwhQ=
+@size 1516
+@ts 1794222346
+include/hyprland/src/render/pass/RendererHintsPassElement.hpp
+@sha RZKnHwmhPPxc5lE8YfdrN5qBT4pzMeNsjMIL2jmiB78=
+@size 713
+@ts 1794222346
+include/hyprland/src/render/pass/ShadowPassElement.hpp
+@sha DowdLJMZbXfIPWVsYP3/TEHZDuu1WIMIA68VXHTinKM=
+@size 784
+@ts 1794222346
+include/hyprland/src/render/pass/SurfacePassElement.hpp
+@sha ueC1haVNr69vcOpK2es3Flk6ATI9hgJRM82FlKYPkHY=
+@size 2802
+@ts 1794222346
+include/hyprland/src/render/pass/TexPassElement.hpp
+@sha YYGezZgAHB4tuNizOBCi9hI6y89E93e6gU2yY7K5ub8=
+@size 3446
+@ts 1794222346
+include/hyprland/src/render/pass/TextureMatteElement.hpp
+@sha Qrrib1IdBs0g73Hpz8kfxCb86A1Sr6IG8yx7SkA0yRg=
+@size 838
+@ts 1794222346
+include/hyprland/src/render/pass/TransformedWindowPassElement.hpp
+@sha PsLf0fb89Hfg50bpUrzlETUaw3CvcB5gDTvvGU0w+zc=
+@size 1763
+@ts 1794222346
+include/hyprland/src/render/scene/
+include/hyprland/src/render/scene/MonitorScene.hpp
+@sha k/0w1EyrY50quBskg/+yDly+6EGIP5D3u6eRf4t9Exk=
+@size 344
+@ts 1794222346
+include/hyprland/src/render/scene/Scene.hpp
+@sha ef8WVS9Ukr34jUphvtP95kYObJZwPcekOo0XDvblehA=
+@size 305
+@ts 1794222346
+include/hyprland/src/render/scene/SceneSelection.hpp
+@sha U3IUgRifSiQQupSvL+D0x4XesTrL4VkJ0tT0RDpSxbA=
+@size 1329
+@ts 1794222346
+include/hyprland/src/render/shaders/
+include/hyprland/src/render/shaders/CM.glsl.inc
+@sha oGc+O7bpwEEMj8hyiGgMfLVVk+6NkbYwJja4rLowqWM=
+@size 575
+@ts 1797489905
+include/hyprland/src/render/shaders/Shaders.hpp
+@sha UPVJu2E7u33fLu4+vhDQtyhJ0M63KT5Es0+LuUA8OE8=
+@size 3156
+@ts 1797489905
+include/hyprland/src/render/shaders/acrylicfinish.frag.inc
+@sha uVqZBfZ7Ln2k7VXCxn6gF1kZm8tWaAyXjpUK176SGzo=
+@size 10254
+@ts 1797489905
+include/hyprland/src/render/shaders/aurorafinish.frag.inc
+@sha 4qwVTuB1sk7dntH17kx+AhP030Take6CrHTzrP2IZA0=
+@size 3005
+@ts 1797489905
+include/hyprland/src/render/shaders/blur1.frag.inc
+@sha bjNPIU8yELTPLjAzIi6GL8Zb1kJZWTl1IkPIjr5HiME=
+@size 509
+@ts 1797489905
+include/hyprland/src/render/shaders/blur1.glsl.inc
+@sha FDeQvnKsIp7eN88+2/8qPy+qmNJ9qxtrExLgiNLzrE4=
+@size 4604
+@ts 1797489905
+include/hyprland/src/render/shaders/blur2.frag.inc
+@sha DfhPcxKl/J7tTdN1mDNGXJUa7EPcjfBkF3PLXHyvDDA=
+@size 381
+@ts 1797489905
+include/hyprland/src/render/shaders/blur2.glsl.inc
+@sha Y65z89IoA7cGibSA6GbM1Sb2bZnHM+/3KhhhN8PT7dM=
+@size 760
+@ts 1797489905
+include/hyprland/src/render/shaders/blurFinish.glsl.inc
+@sha NeWxquoImWToHw2gAtu499wd2uGypJY72PVp4s9mDi4=
+@size 1331
+@ts 1797489905
+include/hyprland/src/render/shaders/blurfinish.frag.inc
+@sha 2Pmba00ANtMLDE7U1/r8TWq+ayNHt8BQqq4U2yavnbE=
+@size 715
+@ts 1797489905
+include/hyprland/src/render/shaders/blurprepare.frag.inc
+@sha HkUxLBlbCRakg2NMRLxjsIMPCak/noslVyVCaraOIes=
+@size 939
+@ts 1797489905
+include/hyprland/src/render/shaders/blurprepare.glsl.inc
+@sha 4t3Gt/XK280rBAIZNT5CKvgK+4vp5FobkZNi4t6mspk=
+@size 1095
+@ts 1797489905
+include/hyprland/src/render/shaders/border.frag.inc
+@sha 54DrizVlsad5PeIHk7Wsxm9XpgR0fDGNlRitPEGA/2w=
+@size 1827
+@ts 1797489905
+include/hyprland/src/render/shaders/border.glsl.inc
+@sha hgGkp+yQl3i1ZrR7vD4p0VuKzKnh3EJTSHiK4P/2lJM=
+@size 4460
+@ts 1797489905
+include/hyprland/src/render/shaders/cm_helpers.glsl.inc
+@sha EHHZ+jcwAdGdc/8CAI/fkj/9lS2Ubl+ge+gUA5zPkqc=
+@size 9835
+@ts 1797489905
+include/hyprland/src/render/shaders/constants.h.inc
+@sha e/SCkYtJkDQeoM5A4q1g6wITsUZ2jBiRGYXw9qQl2NE=
+@size 1805
+@ts 1797489905
+include/hyprland/src/render/shaders/defines.h.inc
+@sha C4uxzdR3onGcvbftosSbPR2be6cUL10P2XaNK9EheWE=
+@size 756
+@ts 1797489905
+include/hyprland/src/render/shaders/dropsfinish.frag.inc
+@sha 2Ll1H+fWcm42T8e7R372vev4Sq9EbHY+gHtJMovfb74=
+@size 14619
+@ts 1797489905
+include/hyprland/src/render/shaders/ext.frag.inc
+@sha VvK48KI4E7fUuGYLSatF1RpHnD20Pz3rW227hHb7KhE=
+@size 1095
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidJar.glsl.inc
+@sha tb0ZWkuMj7v+TMe9vSn7CR2/kiqrGahzzXl1NHDN/cw=
+@size 4722
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjarfinish.frag.inc
+@sha BrOaYncC/EIKi4rBhq1d03lJxnt6tuqopcqCfDGPpws=
+@size 8321
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjargraph.frag.inc
+@sha POBmc56500bJiDUSPhwGGURooEsLzT+juq6ptoHFfDQ=
+@size 4974
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjarhistoryresample.frag.inc
+@sha sMv1RrR7Aw4F+Cts6S6Av+o1xvKb8XFFc9j49MWCRnM=
+@size 639
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjarinit.frag.inc
+@sha PWttEfGRENv9m9qycpWJ/6j786Ejl3nXSOJ+lpWn4Uc=
+@size 1989
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjarresample.frag.inc
+@sha rDctf50tfbe+wGYBqpkdQx8prJcx/jxubcDPdEPt2ag=
+@size 1681
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjarstep.frag.inc
+@sha 3+vcGbDzJnmbSQipw95rY4hMz2aCK6zzp9p1lDEatjA=
+@size 3804
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjartrack.frag.inc
+@sha KugcZm1l05aNS/rVrPKHGmmArXUrfWEZGrsRLJaqPGE=
+@size 3029
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjartrackingresample.frag.inc
+@sha hvMRNb+aLE2Pbc7C3jGsG8D6uM44DbhOQM/nqlebY00=
+@size 606
+@ts 1797489905
+include/hyprland/src/render/shaders/fluidjarvisual.frag.inc
+@sha SVlH2lFt/x8LDthwhQnAJo17I91wMHJfHkuWikgheU8=
+@size 3392
+@ts 1797489905
+include/hyprland/src/render/shaders/frostfinish.frag.inc
+@sha MkLUaA0vknHgWHxizH3GzlxpjCieE6W6MgAL+zdOLg4=
+@size 2880
+@ts 1797489905
+include/hyprland/src/render/shaders/gain.glsl.inc
+@sha 5jjquifXUWskXdapdAajs0JdmipiWbQtn0ljrr2yuYw=
+@size 209
+@ts 1797489905
+include/hyprland/src/render/shaders/glassFinish.glsl.inc
+@sha ovssy3Bb+agBOAB5JawtPaoQm0lZKLLC7Hhwc0z9KPE=
+@size 792
+@ts 1797489905
+include/hyprland/src/render/shaders/glitch.frag.inc
+@sha bXwyXJtOdmoOdiM69StbWYg4XKFP3ZHoVmgVA1f2x/8=
+@size 2435
+@ts 1797489905
+include/hyprland/src/render/shaders/glsl/
+include/hyprland/src/render/shaders/glsl/constants.h
+@sha QEZ6WKUm0DgxPi+f+tlAhiWZ0tkN71/v/hx2CLj4XQQ=
+@size 1797
+@ts 1794222346
+include/hyprland/src/render/shaders/glsl/defines.h
+@sha OdhzTVtAdCZ0ceqAJQbTZ5smO3Zlm7Sb12E01o0zxnU=
+@size 748
+@ts 1794222346
+include/hyprland/src/render/shaders/gradient.glsl.inc
+@sha F6Yc08XmRumjaIf9aEinF898N7bNsnfBMhDd42TvJDA=
+@size 3685
+@ts 1797489905
+include/hyprland/src/render/shaders/hazefinish.frag.inc
+@sha cGYAhdG7pkhQSkSupmKnspna3GsrxhmZaBLGrnOyVn0=
+@size 2210
+@ts 1797489905
+include/hyprland/src/render/shaders/heatshimmerfinish.frag.inc
+@sha EgwATfEBjJseU3o2G6Fjud+dy/OVcjvewRQZiy/hbmM=
+@size 1326
+@ts 1797489905
+include/hyprland/src/render/shaders/inner_glow.frag.inc
+@sha FrJ9Qrwd6gSbndFZa9t7D2kmL8HWOOEIXw//qawMA0o=
+@size 1223
+@ts 1797489905
+include/hyprland/src/render/shaders/inner_glow.glsl.inc
+@sha HmpnM+J7IDhajXLypvNjcY+DeD7V1NtvzMetX4tFYK0=
+@size 2536
+@ts 1797489905
+include/hyprland/src/render/shaders/motion_blur.glsl.inc
+@sha 3LsG8zJQn+kpgCy3jQhAGyXoOh3HEj6P/1KpseXIYKo=
+@size 1189
+@ts 1797489905
+include/hyprland/src/render/shaders/passthru.frag.inc
+@sha 4xrEPf9xCCWXIYVUliin3moEbBaDBrXAq4J7oeQBRpA=
+@size 204
+@ts 1797489905
+include/hyprland/src/render/shaders/prismfinish.frag.inc
+@sha Aqei9i5FNikQH4HXE99ABwkmddDiOh/oXKnSk++X53s=
+@size 3755
+@ts 1797489905
+include/hyprland/src/render/shaders/quad.frag.inc
+@sha oSRbBh6zBvU35cGz3gpgcYqzOQ1OyW+lK3bmaE53fzo=
+@size 779
+@ts 1797489905
+include/hyprland/src/render/shaders/rgbamatte.frag.inc
+@sha /P856oJdpev0kv+rOvmmjZBTTGE5kNpXh1sQ/ZthJoM=
+@size 565
+@ts 1797489905
+include/hyprland/src/render/shaders/ripplefinish.frag.inc
+@sha n1IcMHct8E6UHCTSciRdTO2b6uVsTJZOtQhipyC1YSk=
+@size 2210
+@ts 1797489905
+include/hyprland/src/render/shaders/rounding.glsl.inc
+@sha 6Ej2SgWAs4xDbwhqN1odBCwMRep+ykzqOW1whXDHayo=
+@size 1128
+@ts 1797489905
+include/hyprland/src/render/shaders/shadow.frag.inc
+@sha IM3RtlGftsWmLybLYCK9uvsYBNdTDrY2tnoFiZre2D4=
+@size 1470
+@ts 1797489905
+include/hyprland/src/render/shaders/shadow.glsl.inc
+@sha Fq5bF9OAPkz4UVCwrBJfnPSnNoFjcJVJ6fy+GOEJzFs=
+@size 5085
+@ts 1797489905
+include/hyprland/src/render/shaders/surface.frag.inc
+@sha 5rI7FEGCYVMkyNl09MatyDot1Ov0JlWXE6Asf73MLwE=
+@size 6213
+@ts 1797489905
+include/hyprland/src/render/shaders/tex300.vert.inc
+@sha iXDIfyMztKYmOaR4Nzj8zZ+ipeu4MY0FdhJggITG9zA=
+@size 339
+@ts 1797489905
+include/hyprland/src/render/shaders/tex320.vert.inc
+@sha umOXx0h+/nZWKtZckFcfmQh0IUARazOb8GZJ12Ldml8=
+@size 339
+@ts 1797489905
+include/hyprland/src/render/shaders/tonemap.glsl.inc
+@sha y0hji2J1SGPfnhIzEk+KpCzkKQ9jCCDvJjmS9xNbdfM=
+@size 3482
+@ts 1797489905
+include/hyprland/src/render/shaders/waterfinish.frag.inc
+@sha ZOu+hfrSWfabPY/1zF0godP5TdLOU9esatyVVf7m8mw=
+@size 1860
+@ts 1797489905
+include/hyprland/src/render/shaders/waterstep.frag.inc
+@sha rqxT6hX2rmAqsA6G7e1lsFlWWLc+XmMhwwJlmqq0owI=
+@size 2076
+@ts 1797489905
+include/hyprland/src/render/transformer/
+include/hyprland/src/render/transformer/MotionBlurTransformer.hpp
+@sha OzMbW8OwHhupCQMM+RAhS3Cmqh7jY4qJ8kAhORaRNaE=
+@size 1782
+@ts 1794222346
+include/hyprland/src/render/transformer/Transformer.hpp
+@sha Ry9dV0bl2zAPTzusQVfOzmYyL+R7Ykp9ZgkwRKEariU=
+@size 2996
+@ts 1794222346
+include/hyprland/src/render/transformer/TransformerList.hpp
+@sha COMnsJrdq68LDsKK73B00VKW9G454+KjjAZGZcxmuDI=
+@size 2079
+@ts 1794222346
+include/hyprland/src/render/transformer/WobbleTransformer.hpp
+@sha 5DM5s2teOd3mxQKv9wRXpfK+3GceUfhouxPYtDtFQ0g=
+@size 1777
+@ts 1794222346
+include/hyprland/src/render/types.hpp
+@sha OlmE3dSRBP5KrK8skStENZH5oKM1TlMnq2dTfUtIOy0=
+@size 5376
+@ts 1794222346
+include/hyprland/src/state/
+include/hyprland/src/state/FallbackState.hpp
+@sha pTU4meyJac3yuUm5i1zdwwYOnDH6CYgxLKq45ovQzT4=
+@size 1275
+@ts 1794222346
+include/hyprland/src/state/MonitorLayoutController.hpp
+@sha 1bUKB+7HrM80V/LABp0ybm/F5yUuGMySUDa1LvR7WYM=
+@size 776
+@ts 1794222346
+include/hyprland/src/state/MonitorPositionController.hpp
+@sha EJ8DhWr61zktIVZdgKsqjbMGaKk4LocqBguNsOTxCPQ=
+@size 400
+@ts 1794222346
+include/hyprland/src/state/MonitorQuery.hpp
+@sha PuQbzfuwUs2GCBEHYmHSgbh8XfQWz5Zh6Da3NFql8wY=
+@size 1716
+@ts 1794222346
+include/hyprland/src/state/MonitorQueryCore.hpp
+@sha gpWB1K6whM3TDenIyOMQ6tONNXBh306CqCedY0hw4PQ=
+@size 2192
+@ts 1794222346
+include/hyprland/src/state/MonitorState.hpp
+@sha 9GvmSZIKJokLI7Gt9vyN3GMnDuDWIcG4l0LFoYd2i6o=
+@size 1535
+@ts 1794222346
+include/hyprland/src/state/MonitorStateTracker.hpp
+@sha jbZM5/wI4Vly/jDfcf6MW3NR/EGP+9dBQyWDd+eay/g=
+@size 577
+@ts 1794222346
+include/hyprland/src/state/WorkspacePlacementController.hpp
+@sha jrlso2f72cismaIjmzX0NeHLlY1Y3ZCUBgmWcVkzcuQ=
+@size 290
+@ts 1794222346
+include/hyprland/src/state/WorkspaceQuery.hpp
+@sha VGO570Ug7NBovDTgB7fLK1cbpMPN//JalGyIf0wlKZA=
+@size 113
+@ts 1794222346
+include/hyprland/src/state/WorkspaceState.hpp
+@sha L3OYVCPsLWYgDafaqMIZ/YO60XWxa2JvCjGFxlNa0rM=
+@size 220
+@ts 1794222346
+include/hyprland/src/state/WorkspaceStateTracker.hpp
+@sha YjcP+qG4VLbJ6bSIg9sfyrhZgtIuofaxh87i1CDlFCE=
+@size 134
+@ts 1794222346
+include/hyprland/src/state/workspace/
+include/hyprland/src/state/workspace/LifecyclePolicy.hpp
+@sha qYnIUi/za4dLjcU/y6DJNqLodIO0F2/N9gEjimg918A=
+@size 3826
+@ts 1794222346
+include/hyprland/src/state/workspace/LifecyclePolicyAdapter.hpp
+@sha dZ88jR2X1jqbUowjN7cTn/UKLcpkafPbycdu4M7Jp1w=
+@size 427
+@ts 1794222346
+include/hyprland/src/state/workspace/PlacementController.hpp
+@sha jLa72wipkTWbkQmI7MYUwxKf77x3iWgxFdO5VrKEhF0=
+@size 1040
+@ts 1794222346
+include/hyprland/src/state/workspace/Query.hpp
+@sha 4eDZ0TRprXPYjmiqghuiGCR51OYcorbMlk5rZ4Ff924=
+@size 862
+@ts 1794222346
+include/hyprland/src/state/workspace/Resolver.hpp
+@sha ezBdppvCz747U+9jjTtqZkTVEqpNPDSI9TyR2EHQyfI=
+@size 350
+@ts 1794222346
+include/hyprland/src/state/workspace/State.hpp
+@sha KaNJC/TGsf5tlZ2OFfnX1Y2fhWuU8V9uq4BUaGivC3E=
+@size 1418
+@ts 1794222346
+include/hyprland/src/state/workspace/StateTracker.hpp
+@sha +vOS6Ran5NTVYWejzLD689pWSSJi6sGWPk/N3SJAp2Y=
+@size 470
+@ts 1794222346
+include/hyprland/src/state/workspace/Target.hpp
+@sha ZYsaIhEpqbzkotP7HjzYpm9pEF4980awYLQZaqJwBJY=
+@size 761
+@ts 1794222346
+include/hyprland/src/version.h
+@sha mvq+Qqmt4j9gdfMfYwBidaDhKk34wxqNSyiId/6V0D4=
+@size 598
+@ts 1797489907
+include/hyprland/src/workspace/
+include/hyprland/src/workspace/AbstractWorkspace.hpp
+@sha 0Hr0ROQ5P7D9HSbnMNPFwdo14pB7soMGviW8XFzUKaI=
+@size 1956
+@ts 1794222346
+include/hyprland/src/workspace/HLWorkspace.hpp
+@sha efjIGtKAVDR6/AfFb5XBDIesJhZwulqp7o1j+DLxtyQ=
+@size 3893
+@ts 1794222346
+include/hyprland/src/workspace/RegularWorkspace.hpp
+@sha cQNAGV4pL6VtVDggQ3vWaby94jZwKpiPjEE4MiD0pPg=
+@size 883
+@ts 1794222346
+include/hyprland/src/workspace/SpecialWorkspace.hpp
+@sha bueiFiZ/ALMd4A53VxtHLLlsjXYp3l+c0a1ZERTogGc=
+@size 408
+@ts 1794222346
+include/hyprland/src/workspace/WorkspaceUtils.hpp
+@sha HC0OKDzHN3GmzPz8bb6nROikbNjpRMd6wy8/whW08sA=
+@size 261
+@ts 1794222346
+include/hyprland/src/workspace/WorkspaceWindowFocusTracker.hpp
+@sha fuxmL1r47tXeZkyzSB8+WcGqq5icVlm2w+iHC3pubts=
+@size 928
+@ts 1794222346
+include/hyprland/src/workspace/filter/
+include/hyprland/src/workspace/filter/WorkspaceFilter.hpp
+@sha wL4lID9RSTlbAkQOBqBniAENXkHHEq0Br0g64JVXrME=
+@size 1619
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/
+include/hyprland/src/workspace/filter/statement/DisplayNamePrefixStatement.hpp
+@sha tf3G92UH9BfTotg0sSkuAArwpyEj4vvu4yr+jRYVxPk=
+@size 396
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/DisplayNameSuffixStatement.hpp
+@sha FENg71CTIcpHxvM38TJKPNhaJaZmGgreYlNY9I1RMhw=
+@size 396
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/FullscreenStatement.hpp
+@sha mRxlstLW0lbOyIhZjXJke+uHCnIComo8Ku+Vai35wqc=
+@size 350
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/IDStatement.hpp
+@sha iAQ3xjS4p9+JOQLXqpyjP/EXX0mmasbyaf5ZH1lvPnw=
+@size 357
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/MonitorStatement.hpp
+@sha lPrpoZ5SglRBEtjaESe45bWOSXG2TWDUfdvgRrpYl1s=
+@size 378
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/NamedAddressableNameStatement.hpp
+@sha nPcIXWg0zjwJctb4QqwADUfOKPmlS1HMYj9yRYJ74+E=
+@size 398
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/NamedStatement.hpp
+@sha fVd2b0QsyAWvlV53kjzgRsZJ05loCOS8nQOH/zbrpdk=
+@size 345
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/RangeStatement.hpp
+@sha Jkc2MuXkCH5fpnazwBGGJBUoGI8Yy06YPyWJT69P5hs=
+@size 400
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/SpecialAddressableNameStatement.hpp
+@sha 8RTHooA1BdlN5tIirPWBSsNh3XMv/6QUs0AUIbuiPMg=
+@size 402
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/SpecialStatement.hpp
+@sha pIYPjep/z/97GndvtDW1niacGpB0a2PwvxgzxIB2heM=
+@size 353
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/Statement.hpp
+@sha GiH5Sd6iyOaUnGKah00D6imn5w2AEtZyn+DBZwTV6vk=
+@size 417
+@ts 1794222346
+include/hyprland/src/workspace/filter/statement/WindowCountStatement.hpp
+@sha VYO4aC2NnnKsKp/2Eb9KI6Ncjt0/bgt0XcPg+PHE9Jk=
+@size 536
+@ts 1794222346
+include/hyprland/src/workspace/presentation/
+include/hyprland/src/workspace/presentation/WorkspacePresentable.hpp
+@sha W3tAk73E/MEWwtN3g1YGcnak56nDEkV8V0ggTh3uRM8=
+@size 610
+@ts 1794222346
+include/hyprland/src/workspace/query/
+include/hyprland/src/workspace/query/Query.hpp
+@sha 1XA46de0I6Hyit8J4EME7qrUtIOjIsM7FRvcgkIMYJY=
+@size 832
+@ts 1794222346
+include/hyprland/src/xwayland/
+include/hyprland/src/xwayland/Dnd.hpp
+@sha rACfFzvHFHx1iVNGxHl4Qaa/4ZyA+DlwF9dBZY6wN/0=
+@size 3245
+@ts 1794222346
+include/hyprland/src/xwayland/Server.hpp
+@sha 7FlA/pLHLVB+8vh1MwZBvD04YTwm5C/2b8RlBC/wYD4=
+@size 1356
+@ts 1794222346
+include/hyprland/src/xwayland/XDataSource.hpp
+@sha IS9Hjs/M6Sn6s4oMw5dJSRWMknu84bpZ2ka7YZNlBeU=
+@size 781
+@ts 1794222346
+include/hyprland/src/xwayland/XSurface.hpp
+@sha vr0Gl79N+FfObmd+J+3lC+AIShhv4fiExax8qzHeDjE=
+@size 4211
+@ts 1794222346
+include/hyprland/src/xwayland/XWM.hpp
+@sha Heb7U51hO3ibNyrXwRKYuT0JwqC5uclr0HdSEiOZxB4=
+@size 8516
+@ts 1794222346
+include/hyprland/src/xwayland/XWayland.hpp
+@sha XDznTxFoqTpNA2KWux4z/neIgi+ZEerR6pjZDWjxMBA=
+@size 3998
+@ts 1794222346
+@man man/man1/Hyprland.1
+@sha vz81QYGDcd/72nJY42U9tdCf2i7bxEVkkmKuUF1KmJI=
+@size 1625
+@ts 1794222346
+@man man/man1/hyprctl.1
+@sha pojwf/VMIqLxb+oM07ASFxC3gFhlbJ4RhUH5DQOVLDs=
+@size 3377
+@ts 1794222346
+share/hypr/
+share/hypr/hyprland.lua
+@sha VVOCOgaNuLeoqNsI/bJ8Jv1f2n5vSjs88FnAgp37EUg=
+@size 12532
+@ts 1794222346
+share/hypr/lockdead.png
+@sha QLcr10fzwvPjWtOjYESROuUET3lPtkeWwuIRKHgGHE0=
+@size 163413
+@ts 1794222346
+share/hypr/lockdead2.png
+@sha IbjK2Sw3NinfF8dZwDhXsm7JZ3vRYy+ZlQEWPDy/bms=
+@size 49466
+@ts 1794222346
+share/hypr/stubs/
+share/hypr/stubs/hl.meta.lua
+@sha FjRhp4e6ktgflGwUvtkKOKdA3tngEL1nwrxL7EEyDh0=
+@size 76715
+@ts 1797489911
+share/hypr/wall0.png
+@sha DF4VzvqWtZONt62BfinrlEfmsO7x79tzYA8vpROQA14=
+@size 14194868
+@ts 1794222346
+share/hypr/wall1.png
+@sha 3+LAIxR2//g9UNChRssnAaqW/2YMbQzQqcNjxruRGBA=
+@size 6144371
+@ts 1794222346
+share/hypr/wall2.png
+@sha l7sf7ZueG3H9joFK7Burcd31+8b/vWoJwtcLCIH4Ey4=
+@size 28264194
+@ts 1794222346
+share/pkgconfig/hyprland.pc
+@sha xH3/A6rQhXwY+y5DyX5bo12NQaIoK7RWotTakRD5+0I=
+@size 507
+@ts 1797489909
+share/wayland-sessions/
+share/wayland-sessions/hyprland.desktop
+@sha GO0SVf/uaO4/k78HmRukxEQv5j6QY4Vkj1xgV7o9++E=
+@size 197
+@ts 1797489910
+share/xdg-desktop-portal/
+share/xdg-desktop-portal/hyprland-portals.conf
+@sha qgYboFMFaZB88oCHDMK4YzPg18KWXZrAIPWz4F6b0uI=
+@size 32
+@ts 1794222346
